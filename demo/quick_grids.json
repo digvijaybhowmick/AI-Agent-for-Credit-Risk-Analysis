@@ -1,0 +1,14 @@
+{
+  "logistic_regression": {
+    "C": [0.1, 1.0],
+    "solver": ["lbfgs"]
+  },
+  "extra_trees": {
+    "max_depth": [8, 12],
+    "min_samples_leaf": [1, 5]
+  },
+  "sgd_text_classifier": {
+    "alpha": [0.0001, 0.001],
+    "penalty": ["l2"]
+  }
+}

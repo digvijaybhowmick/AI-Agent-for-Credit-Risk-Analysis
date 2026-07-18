@@ -21,13 +21,17 @@ class ReportAgent:
         training = context["training"]
         governance = context["governance"]
         explainability = context["explainability"]
+        vintages = context.get("vintage_validation", {})
         model_rows = "".join(
             "<tr>"
             f"<td>{html.escape(name)}</td>"
             f"<td>{record['training_rows']:,}</td>"
             f"<td>{record['training_seconds']:.2f}s</td>"
+            f"<td>{record['best_cv_score']:.4f}</td>"
+            f"<td>{record['iterations_tested']}</td>"
             f"<td>{record['train_roc_auc']:.4f}</td>"
             f"<td>{record['test_roc_auc']:.4f}</td>"
+            f"<td>{html.escape(str(record['hyperparameters']))}</td>"
             "</tr>"
             for name, record in training["records"].items()
         )
@@ -45,6 +49,28 @@ class ReportAgent:
         reasoning = "".join(
             f"<li>{html.escape(reason)}</li>"
             for reason in strategy["reasoning"]
+        )
+        vintage_rows = "".join(
+            f"<tr><td>{html.escape(name.upper())}</td>"
+            f"<td>{html.escape(result.get('status', 'UNKNOWN'))}</td>"
+            f"<td>{html.escape(str(result.get('rows', '—')))}</td>"
+            f"<td>{html.escape(str(result.get('drift', {}).get('score_psi', '—')))}</td>"
+            f"<td>{html.escape(str(result.get('metrics', {}).get('roc_auc', '—')))}</td>"
+            f"<td>{html.escape(result.get('error', ''))}</td></tr>"
+            for name, result in vintages.items()
+        )
+        iteration_sections = "".join(
+            f"<details><summary>{html.escape(name)} — "
+            f"{len(record['search_iterations'])} iterations</summary>"
+            + "".join(
+                "<h4>Iteration "
+                f"{iteration['iteration']} (rank {iteration['rank']})</h4>"
+                f"<p>Parameters: {html.escape(str(iteration['parameters']))}</p>"
+                f"<table>{self._table(iteration['validation_metrics'])}</table>"
+                for iteration in record["search_iterations"]
+            )
+            + "</details>"
+            for name, record in training["records"].items()
         )
         document = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -74,11 +100,16 @@ Governance decision: <strong>{governance["status"]}</strong>.</p>
 <h2>Feature Engineering</h2><table>{decisions}</table>
 <p>Dropped: {html.escape(", ".join(feature["dropped_columns"]) or "None")}</p>
 <h2>Models Trained</h2><table><tr><th>Model</th><th>Training Rows</th><th>Time</th>
-<th>Train AUC</th><th>Test AUC</th></tr>{model_rows}</table>
+<th>Best CV</th><th>Iterations</th><th>Train AUC</th><th>Test AUC</th>
+<th>Best Parameters</th></tr>{model_rows}</table>
+<h2>All Grid Iteration Metrics</h2>{iteration_sections}
 <h2>Winner and Validation Pack</h2><table>{metrics}</table>
 <h2>Explainability</h2>
 <p>Status: {explainability["status"]}. Top features:
 {html.escape(", ".join(x["feature"] for x in explainability["top_features"][:10]))}</p>
+<h2>Out-of-Time Vintage Validation</h2>
+<table><tr><th>Vintage</th><th>Status</th><th>Rows</th><th>Score PSI</th>
+<th>ROC AUC</th><th>Error</th></tr>{vintage_rows}</table>
 <h2>Plots</h2><div class="plots">{images}</div>
 </body></html>"""
         path = self.reports_dir / "Model_Report.html"

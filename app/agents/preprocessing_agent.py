@@ -4,6 +4,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 from app.core.logger import logger
+from app.utils.text import TextTfidfTransformer
 
 
 class PreprocessingAgent:
@@ -19,6 +20,11 @@ class PreprocessingAgent:
                 f"Target column '{self.target_column}' is missing"
             )
         X = frame.drop(columns=[self.target_column])
+        text_columns = [
+            column
+            for column in decisions.get("text_columns", [])
+            if column in X
+        ]
         raw_target = frame[self.target_column]
         classes = list(raw_target.dropna().unique())
         if len(classes) != 2:
@@ -49,6 +55,9 @@ class PreprocessingAgent:
         categorical = X.select_dtypes(
             include=["object", "category", "bool"]
         ).columns.tolist()
+        categorical = [
+            column for column in categorical if column not in text_columns
+        ]
 
         numeric_steps = [
             (
@@ -76,18 +85,27 @@ class PreprocessingAgent:
                 OneHotEncoder(handle_unknown="ignore"),
             ),
         ]
-        preprocessor = ColumnTransformer(
-            [
+        transformers = [
                 ("num", Pipeline(numeric_steps), numerical),
                 ("cat", Pipeline(categorical_steps), categorical),
-            ]
-        )
+        ]
+        text_settings = decisions.get("text_settings", {})
+        for column in text_columns:
+            transformers.append(
+                (
+                    f"text_{column}",
+                    TextTfidfTransformer(**text_settings),
+                    [column],
+                )
+            )
+        preprocessor = ColumnTransformer(transformers)
         output = {
             "X": X,
             "y": y,
             "preprocessor": preprocessor,
             "numerical_columns": numerical,
             "categorical_columns": categorical,
+            "text_columns": text_columns,
             "decisions": decisions,
             "target_mapping": {
                 str(key): value

@@ -12,8 +12,11 @@ from app.agents.feature_engineering_agent import FeatureEngineeringAgent
 from app.agents.governance_agent import GovernanceAgent
 from app.agents.preprocessing_agent import PreprocessingAgent
 from app.agents.strategy_agent import StrategyAgent
+from app.agents.training_agent import TrainingAgent
 from app.data.dataset_manager import DatasetManager
 from app.data.loader import DataLoader
+from app.data.tabular_reader import read_tabular_data
+from demo.generate_demo_data import create_demo_data
 
 
 class DataLoaderTests(unittest.TestCase):
@@ -77,6 +80,40 @@ class DataLoaderTests(unittest.TestCase):
 
         self.assertEqual(result.shape, (2, 2))
 
+    def test_reads_common_uploaded_tabular_formats(self):
+        frame = pd.DataFrame(
+            {"target": [0, 1], "feature": [1.5, 2.5]}
+        )
+        files = {
+            "data.tsv": lambda path: frame.to_csv(
+                path, sep="\t", index=False
+            ),
+            "data.xlsx": lambda path: frame.to_excel(path, index=False),
+            "data.parquet": lambda path: frame.to_parquet(
+                path, index=False
+            ),
+            "data.json": lambda path: frame.to_json(
+                path, orient="records"
+            ),
+            "data.jsonl": lambda path: frame.to_json(
+                path, orient="records", lines=True
+            ),
+            "data.feather": lambda path: frame.to_feather(path),
+        }
+        for filename, writer in files.items():
+            with self.subTest(filename=filename):
+                path = self.dataset_path / filename
+                writer(path)
+                result = read_tabular_data(path)
+                self.assertEqual(result.shape, (2, 2))
+
+    def test_rejects_unsupported_upload_format(self):
+        path = self.dataset_path / "data.xml"
+        path.write_text("<data />", encoding="utf-8")
+
+        with self.assertRaisesRegex(ValueError, "Unsupported"):
+            read_tabular_data(path)
+
 
 class DatasetManagerTests(unittest.TestCase):
     def test_uses_expected_kaggle_dataset_handle(self):
@@ -92,6 +129,17 @@ class DatasetManagerTests(unittest.TestCase):
             "adarshpathak2004/home-credit-default-risk"
         )
         self.assertEqual(result, Path(directory))
+
+
+class DemoTests(unittest.TestCase):
+    def test_demo_generator_is_reproducible_and_model_ready(self):
+        first = create_demo_data(rows=200, random_state=7)
+        second = create_demo_data(rows=200, random_state=7)
+
+        pd.testing.assert_frame_equal(first, second)
+        self.assertEqual(first.shape, (200, 11))
+        self.assertEqual(set(first["default_flag"].unique()), {0, 1})
+        self.assertGreater(first["annual_income"].isna().sum(), 0)
 
 
 class PreprocessingTests(unittest.TestCase):
@@ -142,6 +190,41 @@ class PreprocessingTests(unittest.TestCase):
 
         self.assertEqual(set(output["y"]), {0, 1})
         self.assertEqual(output["target_mapping"], {"bad": 0, "good": 1})
+
+    def test_preprocessor_supports_nlp_text_columns(self):
+        frame = pd.DataFrame(
+            {
+                "TARGET": [0, 1, 0, 1],
+                "notes": [
+                    "stable income",
+                    "late payment",
+                    "stable employment",
+                    "payment default",
+                ],
+                "income": [1.0, 2.0, 3.0, 4.0],
+            }
+        )
+        feature_output = {
+            "data": frame,
+            "decisions": {
+                "numeric_imputation": "median",
+                "categorical_imputation": "most_frequent",
+                "scaling": True,
+                "text_columns": ["notes"],
+                "text_settings": {
+                    "max_features": 20,
+                    "ngram_range": [1, 2],
+                    "min_df": 1,
+                },
+            },
+        }
+        output = PreprocessingAgent(feature_output).preprocess()
+        transformed = output["preprocessor"].fit_transform(
+            output["X"], output["y"]
+        )
+
+        self.assertEqual(output["text_columns"], ["notes"])
+        self.assertGreater(transformed.shape[1], 2)
 
 
 class LifecycleAgentTests(unittest.TestCase):
@@ -288,6 +371,88 @@ class LifecycleAgentTests(unittest.TestCase):
 
         self.assertEqual(decision["status"], "APPROVED")
         self.assertEqual(decision["confusion_matrix"]["tp"], 2)
+
+    def test_training_agent_records_every_grid_search_iteration(self):
+        from sklearn.linear_model import LogisticRegression
+
+        frame = pd.DataFrame(
+            {
+                "TARGET": [0, 1] * 30,
+                "feature": list(range(60)),
+            }
+        )
+        feature_output = {
+            "data": frame,
+            "decisions": {
+                "numeric_imputation": "median",
+                "categorical_imputation": "most_frequent",
+                "scaling": True,
+            },
+        }
+        preprocessing = PreprocessingAgent(feature_output).preprocess()
+        candidate_output = {
+            "models": {
+                "logistic_regression": LogisticRegression(max_iter=500)
+            },
+            "parameter_grids": {
+                "logistic_regression": {"C": [0.1, 1.0]}
+            },
+        }
+        config = {
+            "test_size": 0.2,
+            "random_state": 42,
+            "models": {"logistic_regression": {}},
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            trainer = TrainingAgent(
+                preprocessing["preprocessor"],
+                candidate_output,
+                config,
+                search_config={
+                    "cv_folds": 2,
+                    "persist_all_iterations": True,
+                },
+                iteration_artifacts_dir=directory,
+            )
+            split = trainer.split(
+                preprocessing["X"], preprocessing["y"]
+            )
+            output = trainer.train(split)
+            record = output["records"]["logistic_regression"]
+            saved_paths = list(
+                record["iteration_model_paths"].values()
+            )
+            self.assertTrue(
+                all(Path(path).is_file() for path in saved_paths)
+            )
+
+        self.assertEqual(record["iterations_tested"], 2)
+        self.assertEqual(len(record["search_iterations"]), 2)
+        self.assertEqual(len(saved_paths), 2)
+        self.assertIn("C", record["hyperparameters"])
+        validation_metrics = record["search_iterations"][0][
+            "validation_metrics"
+        ]
+        required_metrics = {
+            "accuracy",
+            "balanced_accuracy",
+            "precision",
+            "recall",
+            "sensitivity",
+            "specificity",
+            "f1",
+            "roc_auc",
+            "gini",
+            "ks",
+            "average_precision",
+            "log_loss",
+            "brier_score",
+            "bad_rate",
+            "approval_rate",
+            "default_rate_approved",
+            "capture_rate",
+        }
+        self.assertTrue(required_metrics.issubset(validation_metrics))
 
 
 if __name__ == "__main__":

@@ -4,8 +4,13 @@ __pycache__/
 logs/
 outputs/*.pkl
 outputs/*.json
+outputs/models/
+outputs/iterations/
 reports/*.html
 plots/*.png
+plots/**/*.png
 catboost_info/
+demo/data/*
+!demo/data/.gitkeep
 .DS_Store
 .env

@@ -95,3 +95,16 @@ class FeatureEngineeringAgent:
             f"{len(output['log_transformed_columns'])}"
         )
         print("=" * 60)
+
+    @staticmethod
+    def apply_to_new_data(frame, feature_output, target_column):
+        transformed = frame.drop(
+            columns=feature_output["dropped_columns"], errors="ignore"
+        ).copy()
+        for column in feature_output["log_transformed_columns"]:
+            if column in transformed:
+                values = transformed[column]
+                transformed[column] = np.sign(values) * np.log1p(
+                    np.abs(values)
+                )
+        return transformed

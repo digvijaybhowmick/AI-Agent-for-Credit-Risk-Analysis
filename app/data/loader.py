@@ -1,8 +1,7 @@
 from pathlib import Path
 
-import pandas as pd
-
 from app.core.logger import logger
+from app.data.tabular_reader import read_tabular_data
 
 
 class DataLoader:
@@ -33,7 +32,7 @@ class DataLoader:
             )
 
         logger.info("Loading dataset from: %s", csv_file)
-        df = pd.read_csv(csv_file, nrows=nrows)
+        df = read_tabular_data(csv_file, nrows=nrows)
 
         if df.empty:
             raise ValueError(f"Dataset is empty: {csv_file}")

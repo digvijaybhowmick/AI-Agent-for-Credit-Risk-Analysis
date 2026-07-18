@@ -15,6 +15,7 @@ from app.agents.preprocessing_agent import PreprocessingAgent
 from app.agents.report_agent import ReportAgent
 from app.agents.strategy_agent import StrategyAgent
 from app.agents.training_agent import TrainingAgent
+from app.agents.vintage_validation_agent import VintageValidationAgent
 from app.core.config import ensure_output_directories, load_yaml
 from app.core.logger import logger
 from app.data.dataset_manager import DatasetManager
@@ -43,6 +44,14 @@ def run(
     dataset_handle=None,
     filename=None,
     target_column=None,
+    selected_features=None,
+    selected_models=None,
+    hyperparameter_grids=None,
+    search_config=None,
+    text_columns=None,
+    text_settings=None,
+    otv1=None,
+    otv2=None,
 ):
     root = ensure_output_directories()
     model_config = load_yaml("config/model_rules.yaml")
@@ -72,12 +81,47 @@ def run(
             filename=filename,
             target_column=target,
         ).load_data(nrows=max_rows)
+    if selected_features:
+        missing_features = [
+            column
+            for column in selected_features
+            if column not in raw_frame.columns
+        ]
+        if missing_features:
+            raise ValueError(
+                f"Selected variables are missing: {missing_features}"
+            )
+        columns = list(dict.fromkeys(selected_features + [target]))
+        raw_frame = raw_frame[columns].copy()
+    if raw_frame.columns.duplicated().any():
+        duplicates = raw_frame.columns[raw_frame.columns.duplicated()].tolist()
+        raise ValueError(f"Dataset contains duplicate columns: {duplicates}")
+    raw_frame = raw_frame.replace([np.inf, -np.inf], np.nan)
+    if raw_frame[target].isna().any():
+        raise ValueError("Target column contains missing or infinite values")
+    if raw_frame[target].nunique() != 2:
+        raise ValueError("Target must contain exactly two classes")
+    requested_folds = int((search_config or {}).get("cv_folds", 3))
+    minority_count = int(raw_frame[target].value_counts().min())
+    if minority_count < requested_folds:
+        raise ValueError(
+            f"The minority target class has {minority_count} rows, but "
+            f"{requested_folds}-fold CV requires at least "
+            f"{requested_folds}. Reduce CV folds or add more observations."
+        )
 
     profile = DatasetProfilerAgent(raw_frame, target).profile()
     strategy_agent = StrategyAgent(
         profile, model_config, evaluation_config
     )
     strategy = strategy_agent.generate()
+    strategy["feature_engineering_decisions"]["text_columns"] = (
+        text_columns or []
+    )
+    strategy["feature_engineering_decisions"]["text_settings"] = (
+        text_settings
+        or {"max_features": 5000, "ngram_range": [1, 2], "min_df": 2}
+    )
     strategy_agent.display(strategy)
 
     feature_output = FeatureEngineeringAgent(
@@ -92,25 +136,31 @@ def run(
 
     candidate_output = CandidateModelAgent(
         model_config, strategy
-    ).build()
+    ).build(
+        selected_models=selected_models,
+        custom_grids=hyperparameter_grids,
+    )
     trainer = TrainingAgent(
         preprocessing["preprocessor"],
         candidate_output,
         model_config,
+        search_config=search_config,
+        iteration_artifacts_dir=root / "outputs" / "iterations",
     )
     split = trainer.split(preprocessing["X"], preprocessing["y"])
     training = trainer.train(split)
 
-    metric = evaluation_config["selection_metric"]
     winner, winning_record = max(
         training["records"].items(),
-        key=lambda item: item[1][f"test_{metric}"],
+        key=lambda item: item[1]["best_cv_score"],
     )
     governance = GovernanceAgent(
         evaluation_config, root / "plots"
     ).validate(winner, winning_record, split)
     explainability = ExplainabilityAgent(root / "plots").explain(
-        winning_record["pipeline"], split["X_test"]
+        winning_record["pipeline"],
+        split["X_test"],
+        split["y_test"],
     )
 
     model_path = root / "outputs" / "best_model.pkl"
@@ -120,6 +170,11 @@ def run(
         winning_record["pipeline"].named_steps["preprocessor"],
         preprocessor_path,
     )
+    model_paths = {}
+    for name, record in training["records"].items():
+        challenger_path = root / "outputs" / "models" / f"{name}.pkl"
+        joblib.dump(record["pipeline"], challenger_path)
+        model_paths[name] = str(challenger_path)
 
     monitoring = MonitoringAgent(
         root / "outputs",
@@ -130,6 +185,34 @@ def run(
         target,
         target_values=preprocessing["y"],
     )
+    vintage_agent = VintageValidationAgent(
+        root / "plots",
+        threshold=evaluation_config.get("threshold", 0.5),
+        drift_threshold=evaluation_config["approval"]["maximum_psi"],
+    )
+    target_mapping = preprocessing["target_mapping"]
+    vintage_validation = {
+        "otv1": vintage_agent.validate(
+            "OTV1",
+            otv1,
+            winning_record["pipeline"],
+            feature_output,
+            list(preprocessing["X"].columns),
+            target,
+            target_mapping,
+            monitoring["baseline"],
+        ),
+        "otv2": vintage_agent.validate(
+            "OTV2",
+            otv2,
+            winning_record["pipeline"],
+            feature_output,
+            list(preprocessing["X"].columns),
+            target,
+            target_mapping,
+            monitoring["baseline"],
+        ),
+    }
     deployment = (
         "DEPLOY"
         if governance["status"] == "APPROVED"
@@ -142,6 +225,7 @@ def run(
         "training": training,
         "governance": governance,
         "explainability": explainability,
+        "vintage_validation": vintage_validation,
         "winner": winner,
         "deployment_recommendation": deployment,
     }
@@ -167,6 +251,7 @@ def run(
                 Path(data_file).name if data_file else filename
             ),
             "target_column": target,
+            "selected_features": selected_features,
         },
         "profile": profile,
         "strategy": strategy,
@@ -176,6 +261,8 @@ def run(
             if key != "data"
         },
         "candidate_models": list(candidate_output["models"]),
+        "parameter_grids": candidate_output["parameter_grids"],
+        "model_paths": model_paths,
         "target_mapping": preprocessing["target_mapping"],
         "unavailable_models": candidate_output["unavailable"],
         "training": training_metadata,
@@ -184,6 +271,7 @@ def run(
         "governance": governance,
         "explainability": explainability,
         "monitoring_baseline": monitoring["path"],
+        "vintage_validation": vintage_validation,
         "report": report,
         "deployment_recommendation": deployment,
     }
@@ -210,6 +298,8 @@ def run(
     logger.info("Autonomous pipeline completed successfully")
     return {
         "model": winning_record["pipeline"],
+        "model_path": str(model_path),
+        "model_paths": model_paths,
         "winner": winner,
         "profile": profile,
         "strategy": strategy,
@@ -218,6 +308,7 @@ def run(
         "governance": governance,
         "explainability": explainability,
         "monitoring": monitoring,
+        "vintage_validation": vintage_validation,
         "report": report,
         "metadata_path": str(metadata_path),
     }
@@ -254,6 +345,24 @@ def parse_args():
         help="Binary target column.",
     )
     parser.add_argument(
+        "--features",
+        help="Comma-separated predictor columns; defaults to all predictors.",
+    )
+    parser.add_argument(
+        "--models",
+        help="Comma-separated algorithms; defaults to strategy selections.",
+    )
+    parser.add_argument(
+        "--grid-config",
+        help="Path to JSON containing per-model parameter grids.",
+    )
+    parser.add_argument(
+        "--cv-folds",
+        type=int,
+        default=3,
+        help="Cross-validation folds used by exhaustive grid search.",
+    )
+    parser.add_argument(
         "--max-rows",
         type=int,
         help="Load the first N rows for a faster development run.",
@@ -263,6 +372,11 @@ def parse_args():
 
 if __name__ == "__main__":
     args = parse_args()
+    custom_grids = None
+    if args.grid_config:
+        custom_grids = json.loads(
+            Path(args.grid_config).read_text(encoding="utf-8")
+        )
     run(
         dataset_path=args.dataset_path,
         data_file=args.data,
@@ -270,4 +384,16 @@ if __name__ == "__main__":
         dataset_handle=args.dataset_handle,
         filename=args.filename,
         target_column=args.target,
+        selected_features=(
+            [value.strip() for value in args.features.split(",")]
+            if args.features
+            else None
+        ),
+        selected_models=(
+            [value.strip() for value in args.models.split(",")]
+            if args.models
+            else None
+        ),
+        hyperparameter_grids=custom_grids,
+        search_config={"cv_folds": args.cv_folds},
     )

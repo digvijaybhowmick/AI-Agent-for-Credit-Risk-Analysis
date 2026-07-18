@@ -13,6 +13,9 @@ models:
     hyperparameters:
       max_iter: 1000
       class_weight: balanced
+    grid:
+      C: [0.1, 1.0, 10.0]
+      solver: [lbfgs, liblinear]
   random_forest:
     enabled: true
     category: standalone
@@ -23,6 +26,9 @@ models:
       max_depth: 12
       min_samples_leaf: 3
       class_weight: balanced
+    grid:
+      max_depth: [8, 12, null]
+      min_samples_leaf: [1, 3, 8]
   extra_trees:
     enabled: true
     category: standalone
@@ -33,6 +39,31 @@ models:
       max_depth: 14
       min_samples_leaf: 3
       class_weight: balanced
+    grid:
+      max_depth: [10, 14, null]
+      min_samples_leaf: [1, 3, 8]
+  decision_tree:
+    enabled: true
+    category: standalone
+    reasons:
+      - Provides a transparent nonlinear tree baseline.
+    hyperparameters:
+      class_weight: balanced
+    grid:
+      max_depth: [4, 8, 12, null]
+      min_samples_leaf: [1, 5, 20]
+      criterion: [gini, entropy]
+  gradient_boosting:
+    enabled: true
+    category: standalone
+    max_rows: 300000
+    reasons:
+      - Classical gradient boosting provides a strong sklearn baseline.
+    hyperparameters:
+      n_estimators: 150
+    grid:
+      learning_rate: [0.03, 0.05, 0.1]
+      max_depth: [2, 3, 5]
   xgboost:
     enabled: true
     category: standalone
@@ -46,6 +77,9 @@ models:
       subsample: 0.8
       colsample_bytree: 0.8
       eval_metric: logloss
+    grid:
+      max_depth: [3, 5, 7]
+      learning_rate: [0.03, 0.05, 0.1]
   lightgbm:
     enabled: true
     category: standalone
@@ -58,6 +92,9 @@ models:
       subsample: 0.8
       colsample_bytree: 0.8
       verbosity: -1
+    grid:
+      num_leaves: [15, 31, 63]
+      learning_rate: [0.03, 0.05, 0.1]
   catboost:
     enabled: true
     category: standalone
@@ -69,6 +106,92 @@ models:
       learning_rate: 0.05
       verbose: false
       allow_writing_files: false
+    grid:
+      depth: [4, 6, 8]
+      learning_rate: [0.03, 0.05, 0.1]
+  neural_network:
+    enabled: true
+    category: deep_learning
+    max_rows: 300000
+    reasons:
+      - A multilayer perceptron captures nonlinear interactions in scaled features.
+      - Uses the same serializable validation and governance workflow.
+    hyperparameters:
+      max_iter: 300
+      early_stopping: true
+      validation_fraction: 0.15
+    grid:
+      hidden_layer_sizes:
+        - [64]
+        - [128, 64]
+      alpha: [0.0001, 0.001]
+      learning_rate_init: [0.001, 0.01]
+  deep_neural_network:
+    enabled: true
+    category: deep_learning
+    max_rows: 300000
+    reasons:
+      - A deeper multilayer network tests higher-order nonlinear interactions.
+    hyperparameters:
+      max_iter: 400
+      early_stopping: true
+      validation_fraction: 0.15
+    grid:
+      hidden_layer_sizes:
+        - [256, 128, 64]
+        - [128, 64, 32]
+      activation: [relu, tanh]
+      alpha: [0.0001, 0.001]
+      learning_rate_init: [0.0005, 0.001]
+  sgd_text_classifier:
+    enabled: true
+    category: nlp
+    reasons:
+      - Sparse-friendly linear learning scales well with TF-IDF text.
+    hyperparameters:
+      loss: log_loss
+      class_weight: balanced
+      max_iter: 1500
+    grid:
+      alpha: [0.00001, 0.0001, 0.001]
+      penalty: [l2, l1, elasticnet]
+  linear_svm:
+    enabled: true
+    category: nlp
+    max_rows: 150000
+    reasons:
+      - A linear support-vector classifier is effective for sparse text features.
+    hyperparameters:
+      kernel: linear
+      probability: true
+      class_weight: balanced
+    grid:
+      C: [0.1, 1.0, 10.0]
+  rbf_svm:
+    enabled: true
+    category: standalone
+    max_rows: 50000
+    reasons:
+      - Nonlinear kernels provide a useful small-data benchmark.
+    hyperparameters:
+      kernel: rbf
+      probability: true
+      class_weight: balanced
+    grid:
+      C: [0.1, 1.0, 10.0]
+      gamma: [scale, auto]
+  knn:
+    enabled: true
+    category: standalone
+    max_rows: 50000
+    reasons:
+      - Nearest-neighbour modelling provides a distance-based benchmark.
+    hyperparameters:
+      n_jobs: -1
+    grid:
+      n_neighbors: [5, 15, 31]
+      weights: [uniform, distance]
+      metric: [minkowski, manhattan]
   bagging:
     enabled: true
     category: ensemble
@@ -77,6 +200,9 @@ models:
       - Bootstrap aggregation reduces estimator variance.
     hyperparameters:
       n_estimators: 40
+    grid:
+      n_estimators: [25, 40, 75]
+      max_samples: [0.7, 1.0]
   adaboost:
     enabled: true
     category: ensemble
@@ -86,13 +212,19 @@ models:
     hyperparameters:
       n_estimators: 100
       learning_rate: 0.05
-      algorithm: SAMME
+    grid:
+      n_estimators: [50, 100, 150]
+      learning_rate: [0.03, 0.05, 0.1]
   soft_voting:
     enabled: true
     category: ensemble
     training_sample_rows: 50000
     reasons:
       - Probability averaging combines linear, bagged, and boosted models.
+    grid:
+      weights:
+        - [1, 1, 1]
+        - [1, 2, 2]
   stacking:
     enabled: true
     category: ensemble
@@ -101,14 +233,10 @@ models:
       - Out-of-fold meta-learning combines complementary model errors.
     hyperparameters:
       cv: 3
+    grid:
+      passthrough: [false, true]
 
 rejected_models:
-  svm:
-    reasons:
-      - Kernel training becomes prohibitively expensive on large datasets.
-  knn:
-    reasons:
-      - Prediction cost and distance concentration degrade at scale.
   naive_bayes:
     reasons:
       - Conditional-independence assumptions are weak for correlated tabular data.

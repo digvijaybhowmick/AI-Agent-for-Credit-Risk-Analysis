@@ -9,6 +9,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from sklearn.inspection import permutation_importance
 
 from app.core.logger import logger
 
@@ -18,10 +19,11 @@ class ExplainabilityAgent:
         self.plots_dir = Path(plots_dir)
         self.sample_size = sample_size
 
-    def explain(self, pipeline, X):
+    def explain(self, pipeline, X, y=None):
         preprocessor = pipeline.named_steps["preprocessor"]
         classifier = pipeline.named_steps["classifier"]
         names = np.asarray(preprocessor.get_feature_names_out())
+        importance_names = names
         importance = self._importance(classifier)
         output = {
             "top_features": [],
@@ -29,18 +31,35 @@ class ExplainabilityAgent:
             "status": "PARTIAL",
             "reason": None,
         }
+        if importance is None and y is not None:
+            try:
+                sample = X.sample(min(2000, len(X)), random_state=42)
+                sample_target = y.loc[sample.index]
+                permutation = permutation_importance(
+                    pipeline,
+                    sample,
+                    sample_target,
+                    scoring="roc_auc",
+                    n_repeats=3,
+                    random_state=42,
+                    n_jobs=1,
+                )
+                importance = permutation.importances_mean
+                importance_names = np.asarray(sample.columns, dtype=str)
+            except Exception as exc:
+                logger.warning("Permutation importance skipped: %s", exc)
         if importance is not None:
             indices = np.argsort(importance)[-20:]
             output["top_features"] = [
                 {
-                    "feature": str(names[index]),
+                    "feature": str(importance_names[index]),
                     "importance": float(importance[index]),
                 }
                 for index in indices[::-1]
             ]
             output["plots"]["feature_importance"] = str(
                 self._feature_importance_plot(
-                    names, importance, indices
+                    importance_names, importance, indices
                 )
             )
 
@@ -61,11 +80,24 @@ class ExplainabilityAgent:
                 explainer = shap.TreeExplainer(classifier)
                 values = explainer(transformed)
                 values.feature_names = list(names)
-            else:
+            elif hasattr(classifier, "coef_"):
                 explainer = shap.Explainer(
                     classifier, transformed, feature_names=names
                 )
                 values = explainer(transformed)
+            else:
+                background = transformed[: min(50, len(transformed))]
+                explained = transformed[: min(25, len(transformed))]
+                explainer = shap.Explainer(
+                    classifier.predict_proba,
+                    background,
+                    feature_names=names,
+                    algorithm="permutation",
+                )
+                values = explainer(
+                    explained,
+                    max_evals=2 * transformed.shape[1] + 1,
+                )
             if values.values.ndim == 3:
                 values = values[:, :, 1]
 
@@ -76,7 +108,8 @@ class ExplainabilityAgent:
             plt.close()
             output["plots"]["shap_summary"] = str(summary)
 
-            top_feature = output["top_features"][0]["feature"]
+            shap_strength = np.abs(values.values).mean(axis=0)
+            top_feature = str(names[int(np.argmax(shap_strength))])
             shap.plots.scatter(
                 values[:, top_feature],
                 color=values,

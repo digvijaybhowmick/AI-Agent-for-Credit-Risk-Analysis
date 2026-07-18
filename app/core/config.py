@@ -13,7 +13,7 @@ def load_yaml(path):
 
 
 def ensure_output_directories():
-    for name in ("outputs", "reports", "plots", "logs"):
+    for name in ("outputs", "outputs/models", "reports", "plots", "logs"):
         (PROJECT_ROOT / name).mkdir(parents=True, exist_ok=True)
 
     return PROJECT_ROOT

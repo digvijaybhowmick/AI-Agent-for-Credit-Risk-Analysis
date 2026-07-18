@@ -1,0 +1,9 @@
+[server]
+# Browser uploads are intentionally capped at 2 GB. For larger files, use the
+# local/server path option. A 1 TB in-memory model run requires a distributed
+# backend and cannot be made safe by only increasing this number.
+maxUploadSize = 2048
+maxMessageSize = 2048
+
+[browser]
+gatherUsageStats = false
