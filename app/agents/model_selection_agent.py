@@ -1,7 +1,7 @@
-from sklearn.pipeline import Pipeline
-from sklearn.metrics import roc_auc_score
-from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import roc_auc_score
+from sklearn.pipeline import Pipeline
 
 from app.core.logger import logger
 

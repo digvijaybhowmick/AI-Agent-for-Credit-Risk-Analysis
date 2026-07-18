@@ -373,7 +373,8 @@ def parse_args():
     return parser.parse_args()
 
 
-if __name__ == "__main__":
+def main():
+    """Run the command-line entry point."""
     args = parse_args()
     custom_grids = None
     if args.grid_config:
@@ -400,3 +401,7 @@ if __name__ == "__main__":
         hyperparameter_grids=custom_grids,
         search_config={"cv_folds": args.cv_folds},
     )
+
+
+if __name__ == "__main__":
+    main()

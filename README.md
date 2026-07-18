@@ -1,5 +1,10 @@
 # Autonomous Credit Risk Modeling Framework
 
+[![Tests](https://github.com/digvijaybhowmick/AI-Agent-for-Credit-Risk-Analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/digvijaybhowmick/AI-Agent-for-Credit-Risk-Analysis/actions/workflows/tests.yml)
+[![Python 3.9–3.12](https://img.shields.io/badge/python-3.9%E2%80%933.12-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Status: Beta](https://img.shields.io/badge/status-beta-orange.svg)](CHANGELOG.md)
+
 **An agentic framework for credit-risk model development, governance,
 explainability, stability monitoring, and reporting.**
 
@@ -92,7 +97,7 @@ tests/                 data and per-agent contract tests
 
 ## Installation
 
-Python 3.10–3.12 is recommended. Clone the project and create an isolated
+Python 3.9–3.12 is supported. Clone the project and create an isolated
 environment:
 
 ```bash
@@ -103,6 +108,9 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
+
+The repository is also an installable Python package. After installation, the
+CLI is available as either `python main.py` or `credit-risk-framework`.
 
 macOS users selecting XGBoost may also need:
 
@@ -309,7 +317,10 @@ Rotation size and retained backups are configurable in `config/app.yaml`.
 ## Quality checks
 
 ```bash
-python -m unittest discover -s tests -v
+python -m pip install -r requirements-dev.txt
+ruff check .
+python -m coverage run -m unittest discover -s tests -v
+python -m coverage report
 python -m compileall -q main.py streamlit_app.py app demo tests
 ```
 
@@ -319,8 +330,10 @@ explainability, monitoring, vintage validation, and reporting. Data loading,
 configuration, upload formats, NLP preprocessing, demo reproducibility, and
 grid-iteration persistence are also tested.
 
-GitHub Actions runs configuration validation, compilation, and the complete
-test suite on every push and pull request.
+GitHub Actions runs configuration validation, linting, compilation, the
+complete test suite, and branch-coverage enforcement on Python 3.9 through 3.12
+for every push and pull request. The Python package and tool configuration live
+in `pyproject.toml`; CI rejects coverage below 70%.
 
 ## Roadmap
 
@@ -338,7 +351,10 @@ test suite on every push and pull request.
 
 ## Contributing
 
-Create a feature branch, add or update tests for the affected agent contract,
-run the quality checks above, and open a pull request. Keep generated models,
-plots, logs, and full reports out of Git; only deliberately curated examples
-belong in `demo/`.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Security
+issues must follow [SECURITY.md](SECURITY.md), and community participation is
+covered by the [Code of Conduct](CODE_OF_CONDUCT.md). Release history is
+recorded in [CHANGELOG.md](CHANGELOG.md).
+
+Keep generated models, plots, logs, and full reports out of Git; only
+deliberately curated examples belong in `demo/`.

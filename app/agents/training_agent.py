@@ -1,5 +1,5 @@
-from time import perf_counter
 from pathlib import Path
+from time import perf_counter
 
 import joblib
 from sklearn.base import clone

@@ -1,7 +1,6 @@
 import logging
 import os
 from logging.handlers import RotatingFileHandler
-from pathlib import Path
 
 from app.core.config import PROJECT_ROOT, load_app_config
 

@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-credit-risk-modeling-framework"
+version = "1.0.0"
+description = "Agentic credit-risk model development, governance, explainability, and monitoring."
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Digvijay Bhowmick"},
+]
+keywords = [
+  "credit-risk",
+  "machine-learning",
+  "model-governance",
+  "mlops",
+  "explainable-ai",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dynamic = ["dependencies"]
+
+[project.urls]
+Homepage = "https://github.com/digvijaybhowmick/AI-Agent-for-Credit-Risk-Analysis"
+Repository = "https://github.com/digvijaybhowmick/AI-Agent-for-Credit-Risk-Analysis"
+Issues = "https://github.com/digvijaybhowmick/AI-Agent-for-Credit-Risk-Analysis/issues"
+
+[project.scripts]
+credit-risk-framework = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+namespaces = true
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.ruff]
+target-version = "py39"
+line-length = 88
+exclude = [".venv", "outputs", "plots", "reports", "logs", "catboost_info"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"demo/run_demo.py" = ["E402"]
+
+[tool.coverage.run]
+branch = true
+source = ["app"]
+omit = [
+  "app/agents/model_selection_agent.py",
+  "app/agents/model_training_agent.py",
+  "app/agents/planner_agent.py",
+]
+
+[tool.coverage.report]
+fail_under = 70
+show_missing = true
+skip_covered = true
+exclude_lines = [
+  "pragma: no cover",
+  "if __name__ == .__main__.:",
+]

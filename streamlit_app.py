@@ -13,7 +13,6 @@ from app.data.tabular_reader import (
 )
 from main import run
 
-
 app_config = load_app_config()
 application = app_config["application"]
 

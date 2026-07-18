@@ -2,7 +2,6 @@ from pathlib import Path
 
 import pandas as pd
 
-
 SUPPORTED_EXTENSIONS = {
     ".csv",
     ".tsv",
