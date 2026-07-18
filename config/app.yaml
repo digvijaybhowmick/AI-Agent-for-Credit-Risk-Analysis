@@ -1,0 +1,22 @@
+application:
+  name: Autonomous Credit Risk Model Development Agent
+  version: 1.0.0
+
+paths:
+  outputs: outputs
+  reports: reports
+  plots: plots
+  logs: logs
+
+logging:
+  level: INFO
+  console: true
+  file: application.log
+  max_bytes: 5000000
+  backup_count: 3
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
+
+runtime:
+  random_state: 42
+  default_cv_folds: 3
+  default_test_size: 0.20

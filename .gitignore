@@ -12,5 +12,8 @@ plots/**/*.png
 catboost_info/
 demo/data/*
 !demo/data/.gitkeep
+!demo/data/demo_credit_data.csv
+!demo/data/demo_otv1.csv
+!demo/data/demo_otv2.csv
 .DS_Store
 .env

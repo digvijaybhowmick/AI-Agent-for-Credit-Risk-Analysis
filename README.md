@@ -4,6 +4,10 @@ A configuration-driven, multi-agent machine-learning workbench for arbitrary
 binary credit-risk datasets. Every agent returns a structured dictionary that
 is consumed by the next stage and persisted in model metadata.
 
+> Status: development/research workbench. The pipeline automates model
+> development and validation, but its output must still pass independent model
+> risk review before a lending decision or production deployment.
+
 ## New here?
 
 Follow the step-by-step [beginner demo](demo/README.md). It includes synthetic
@@ -12,25 +16,45 @@ troubleshooting—no Kaggle account or machine-learning background required.
 
 ## Architecture
 
+```mermaid
+flowchart TD
+    A[Dataset upload / path / Kaggle] --> B[Dataset Profiler Agent]
+    B --> C[Strategy Agent]
+    C --> D[Feature Engineering Agent]
+    D --> E[Preprocessing Agent]
+    E --> F[Candidate Model Agent]
+    F --> G[Training + Grid Search Agent]
+    G --> H[Governance Agent]
+    G --> I[Explainability Agent]
+    H --> J[Monitoring + Vintage Validation]
+    I --> K[Report Agent]
+    J --> K
+    K --> L[(Models, metadata, HTML and plots)]
+    M[model_rules.yaml] --> C
+    N[evaluation.yaml] --> H
+    O[app.yaml + environment] --> B
+```
+
+Each arrow is a structured dictionary contract. Agents do not independently
+re-read or reinterpret the source dataset.
+
+### Repository layout
+
 ```text
-Dataset Manager → Dataset Profiler → Strategy Agent
-                                      │
-                                      ▼
-Feature Engineering → Preprocessing → Candidate Model Agent
-                                      │
-                                      ▼
-                              Training Agent
-                                      │
-                    ┌─────────────────┴──────────────────┐
-                    ▼                                    ▼
-             Governance Agent                    Explainability Agent
-                    │                                    │
-                    └───────────────┬────────────────────┘
-                                    ▼
-                       Monitoring + Report Agents
-                                    │
-                                    ▼
-                  Model, preprocessor, metadata, HTML, plots
+app/
+  agents/              pipeline stages
+  core/                configuration and rotating logging
+  data/                Kaggle and multi-format table readers
+  utils/               evaluation, scoring and NLP utilities
+config/
+  app.yaml             runtime paths and logging
+  model_rules.yaml     model registry and default grids
+  evaluation.yaml      selection and governance thresholds
+demo/
+  data/                tracked development and OTV examples
+  sample_outputs/      report and metadata examples
+tests/                 data and per-agent contract tests
+.github/workflows/     continuous integration
 ```
 
 ## Agent responsibilities
@@ -59,16 +83,28 @@ Feature Engineering → Preprocessing → Candidate Model Agent
   the profile, reasoning, decisions, models, validation pack, plots, winner,
   and deployment recommendation.
 
-## Setup
+## Installation
 
-Use one Python environment consistently:
+Python 3.10–3.12 is recommended. Clone the project and create an isolated
+environment:
 
 ```bash
+git clone https://github.com/digvijaybhowmick/AI-Agent-for-Credit-Risk-Analysis.git
+cd AI-Agent-for-Credit-Risk-Analysis
+python3 -m venv .venv
 source .venv/bin/activate
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-Do not combine the commands as `pthonsource`.
+macOS users selecting XGBoost may also need:
+
+```bash
+brew install libomp
+```
+
+Use the same Python environment for installation and execution. Do not combine
+the activation command with `python` as `pthonsource`.
 
 ## Run
 
@@ -130,7 +166,11 @@ than individual CV folds.
 Only the dataset and target are required:
 
 ```bash
-python main.py --data /path/to/dataset.csv --target target_column
+python main.py \
+  --data demo/data/demo_credit_data.csv \
+  --target default_flag \
+  --models logistic_regression \
+  --cv-folds 3
 ```
 
 Select variables and algorithms:
@@ -226,10 +266,72 @@ plots/
 Model and governance rules live in `config/model_rules.yaml` and
 `config/evaluation.yaml`.
 
-## Tests
+### Sample terminal output
+
+Exact metrics vary by environment and selected grid:
+
+```text
+AUTONOMOUS PIPELINE COMPLETE
+Winner              : logistic_regression
+ROC AUC             : 0.7304
+Governance          : APPROVED
+Deployment          : DEPLOY
+Model               : outputs/best_model.pkl
+Metadata            : outputs/model_metadata.json
+Report              : reports/Model_Report.html
+```
+
+This snapshot came from the example command above on July 18, 2026; exact
+metrics can vary slightly by dependency version. Tracked examples are available in
+[`demo/data`](demo/data) and
+[`demo/sample_outputs`](demo/sample_outputs). The datasets are synthetic and
+contain no real customer information.
+
+## Configuration and logging
+
+- `config/app.yaml` controls paths, runtime defaults, and logging.
+- `config/model_rules.yaml` is the algorithm registry and default search space.
+- `config/evaluation.yaml` controls the champion metric and approval limits.
+- `CREDIT_RISK_ENV=production` optionally overlays
+  `config/app.production.yaml` when that file exists.
+- `CREDIT_RISK_LOG_LEVEL=DEBUG` overrides the configured log level.
+
+Logs go to both the console and the rotating file `logs/application.log`.
+Rotation size and retained backups are configurable in `config/app.yaml`.
+
+## Quality checks
 
 ```bash
 python -m unittest discover -s tests -v
+python -m compileall -q main.py streamlit_app.py app demo tests
 ```
 
-CI runs compilation and this test suite on every push and pull request.
+Tests cover the active agent contracts: profiling, strategy, feature
+engineering, preprocessing, candidate construction, training, governance,
+explainability, monitoring, vintage validation, and reporting. Data loading,
+configuration, upload formats, NLP preprocessing, demo reproducibility, and
+grid-iteration persistence are also tested.
+
+GitHub Actions runs configuration validation, compilation, and the complete
+test suite on every push and pull request.
+
+## Roadmap
+
+- [x] Configuration-driven model registry and governance rules
+- [x] Multi-format data upload, variable selection, NLP, ML/DL and ensembles
+- [x] Per-iteration validation pack and downloadable model artifacts
+- [x] OTV1/OTV2 stability validation, explainability and HTML reporting
+- [x] Rotating logs, per-agent contract tests and continuous integration
+- [ ] Replace in-memory processing with a Spark/Dask backend for very large data
+- [ ] Add experiment tracking and a versioned model registry
+- [ ] Add API serving, authentication and role-based access
+- [ ] Add container images and deployment manifests
+- [ ] Add data-contract/schema validation and fairness monitoring
+- [ ] Add scheduled drift checks and automated retraining approval workflows
+
+## Contributing
+
+Create a feature branch, add or update tests for the affected agent contract,
+run the quality checks above, and open a pull request. Keep generated models,
+plots, logs, and full reports out of Git; only deliberately curated examples
+belong in `demo/`.

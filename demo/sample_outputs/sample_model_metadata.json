@@ -1,0 +1,19 @@
+{
+  "note": "Illustrative output. Run demo/run_demo.py for actual values.",
+  "winner": "logistic_regression",
+  "governance": {
+    "status": "APPROVED",
+    "metrics": {
+      "roc_auc": 0.78,
+      "ks": 0.44,
+      "balanced_accuracy": 0.71,
+      "log_loss": 0.39,
+      "psi": 0.08
+    }
+  },
+  "vintage_validation": {
+    "otv1": {"status": "COMPLETE", "drift_detected": false},
+    "otv2": {"status": "COMPLETE", "drift_detected": false}
+  },
+  "deployment_recommendation": "DEPLOY"
+}

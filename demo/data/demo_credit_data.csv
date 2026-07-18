@@ -1,0 +1,1501 @@
+customer_id,age,annual_income,loan_amount,credit_utilization,late_payments,employment_years,home_ownership,loan_purpose,application_notes,default_flag
+100001,25,46495.07,14189.27,0.2731,1,5,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100002,58,,8107.69,0.3254,1,26,mortgage,education,education applicant stable employment previous payment delay,0
+100003,53,13982.95,14127.74,0.529,0,17,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100004,42,21522.38,7973.44,0.7337,0,8,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100005,42,29507.88,6536.92,0.3765,1,8,rent,auto,auto applicant stable employment previous payment delay,1
+100006,63,109496.56,15557.43,0.3013,0,31,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100007,25,57263.74,14736.74,0.8962,1,0,own,auto,auto applicant new employment previous payment delay,0
+100008,55,74758.97,19468.12,0.2786,0,27,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100009,30,,55315.67,0.3703,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100010,25,26482.92,15998.31,0.2905,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100011,46,62711.34,18311.84,0.2615,1,14,rent,home,home applicant stable employment previous payment delay,0
+100012,68,50617.41,6631.49,0.2581,0,38,rent,auto,auto applicant stable employment clean payment history,0
+100013,57,66290.8,5787.82,0.5845,1,20,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100014,58,44213.3,37378.06,0.3115,1,16,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100015,56,57123.97,7330.05,0.2248,2,21,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100016,59,53474.78,6777.99,0.579,0,36,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100017,46,75189.89,13024.48,0.162,0,10,mortgage,home,home applicant stable employment clean payment history,0
+100018,27,76408.91,12599.03,0.336,0,0,rent,home,home applicant new employment clean payment history,0
+100019,62,20111.97,7430.67,0.6353,2,41,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100020,43,14242.74,10957.37,0.472,3,19,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100021,45,85047.05,29705.7,0.8474,0,1,rent,home,home applicant new employment clean payment history,0
+100022,39,94206.91,7911.75,0.3469,0,9,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100023,29,27963.56,5399.78,0.35,0,4,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100024,66,17625.3,24653.79,0.3057,0,43,mortgage,home,home applicant stable employment clean payment history,0
+100025,59,51764.98,18397.92,0.4859,0,23,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100026,52,81794.15,8925.46,0.405,0,13,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100027,40,131752.04,4777.11,0.4775,0,12,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100028,61,65118.48,8233.73,0.2254,0,39,own,auto,auto applicant stable employment clean payment history,0
+100029,47,39956.87,12893.03,0.5154,0,19,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100030,42,29994.77,28500.78,0.5319,0,6,rent,auto,auto applicant stable employment clean payment history,0
+100031,43,49330.52,6810.51,0.4092,1,21,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100032,32,41581.24,12645.57,0.2594,1,6,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100033,25,28049.12,20719.78,0.6798,0,5,mortgage,auto,auto applicant stable employment clean payment history,0
+100034,48,151269.09,2841.75,0.5658,0,17,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100035,64,130854.67,26159.33,0.4828,0,40,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100036,24,91567.05,6194.44,0.1447,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100037,63,29540.94,16577.42,0.4216,1,41,rent,home,home applicant stable employment previous payment delay,0
+100038,61,78453.44,15683.18,0.4777,0,23,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100039,34,69688.77,27037.53,0.2662,1,2,mortgage,auto,auto applicant new employment previous payment delay,0
+100040,51,62529.9,19112.56,0.2649,0,8,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100041,29,97471.56,2849.11,0.5574,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100042,58,69525.87,8021.6,0.3991,1,33,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100043,55,73644.73,14615.43,0.2431,2,30,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100044,38,69584.59,11769.46,0.3423,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100045,24,59126.55,18223.13,0.1377,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100046,68,18379.92,22316.65,0.3948,0,40,mortgage,education,education applicant stable employment clean payment history,0
+100047,42,51327.99,19840.76,0.8477,1,6,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100048,64,36101.67,11622.77,0.4201,0,31,rent,home,home applicant stable employment clean payment history,0
+100049,54,24247.95,4023.39,0.4827,1,32,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100050,59,123623.9,9936.17,0.3685,2,22,rent,auto,auto applicant stable employment previous payment delay,0
+100051,58,126873.71,17511.96,0.2061,2,36,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100052,30,103525.3,6576.18,0.3583,4,6,mortgage,home,home applicant stable employment previous payment delay,0
+100053,38,56408.06,20137.29,0.3469,1,1,rent,education,education applicant new employment previous payment delay,1
+100054,43,103037.04,24111.78,0.6394,1,12,rent,home,home applicant stable employment previous payment delay,0
+100055,45,49346.85,14508.12,0.2665,1,20,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100056,23,54805.1,1823.55,0.5826,1,2,rent,auto,auto applicant new employment previous payment delay,0
+100057,47,26865.3,5821.09,0.2541,0,13,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100058,28,60982.68,45525.28,0.4878,2,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100059,57,50676.23,9365.15,0.1563,0,32,rent,home,home applicant stable employment clean payment history,0
+100060,54,23945.64,3678.67,0.4914,1,24,own,auto,auto applicant stable employment previous payment delay,0
+100061,66,47659.71,29819.29,0.2702,1,38,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100062,57,46917.63,13476.21,0.1092,0,15,rent,auto,auto applicant stable employment clean payment history,0
+100063,38,131749.63,27397.62,0.2256,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+100064,68,80163.0,15994.87,0.4486,3,42,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100065,41,49330.36,17998.86,0.4228,1,9,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100066,36,56209.05,16915.0,0.1094,2,0,rent,auto,auto applicant new employment previous payment delay,0
+100067,65,50227.44,21022.9,0.4622,1,37,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100068,39,43844.18,58707.91,0.3457,0,16,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100069,24,27028.98,25113.33,0.2341,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100070,44,45112.81,4782.79,0.2598,1,9,mortgage,auto,auto applicant stable employment previous payment delay,0
+100071,59,32521.15,17860.2,0.4357,1,15,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100072,30,24644.93,28056.13,0.3457,0,3,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100073,43,64936.94,29195.08,0.24,2,22,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100074,27,60790.91,10124.43,0.293,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100075,54,18348.64,28487.31,0.2334,0,24,rent,education,education applicant stable employment clean payment history,0
+100076,44,45822.18,24416.94,0.28,3,22,mortgage,home,home applicant stable employment previous payment delay,0
+100077,37,84764.81,71120.89,0.1294,1,17,rent,auto,auto applicant stable employment previous payment delay,0
+100078,32,87778.6,8205.0,0.1046,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100079,48,86181.45,9606.45,0.2431,0,8,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100080,53,50081.26,10949.21,0.5112,0,28,rent,auto,auto applicant stable employment clean payment history,0
+100081,67,30798.62,9714.31,0.3657,2,34,rent,education,education applicant stable employment previous payment delay,0
+100082,42,27010.09,7491.22,0.4612,0,8,mortgage,auto,auto applicant stable employment clean payment history,0
+100083,28,59250.69,2217.78,0.3572,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100084,61,60391.52,10071.3,0.4352,0,17,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100085,51,99511.86,16984.95,0.2407,4,9,rent,auto,auto applicant stable employment previous payment delay,1
+100086,55,89768.45,9695.39,0.2407,0,28,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100087,25,45582.28,47004.46,0.3538,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+100088,36,24727.88,13476.39,0.6063,2,16,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100089,58,41129.93,30920.32,0.198,0,14,mortgage,home,home applicant stable employment clean payment history,0
+100090,61,55241.91,15834.13,0.269,0,38,mortgage,education,education applicant stable employment clean payment history,0
+100091,42,43864.22,22860.48,0.2814,0,20,own,home,home applicant stable employment clean payment history,0
+100092,60,,16018.62,0.7792,1,38,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100093,62,56335.87,32523.23,0.3908,0,39,rent,auto,auto applicant stable employment clean payment history,0
+100094,39,37153.87,13854.43,0.3713,2,8,rent,education,education applicant stable employment previous payment delay,0
+100095,65,34702.38,18443.71,0.2777,0,29,rent,home,home applicant stable employment clean payment history,0
+100096,35,58180.12,16951.58,0.0192,0,0,rent,auto,auto applicant new employment clean payment history,0
+100097,32,39297.02,11076.87,0.5597,0,12,own,auto,auto applicant stable employment clean payment history,1
+100098,54,56064.46,17382.84,0.1465,0,27,rent,auto,auto applicant stable employment clean payment history,0
+100099,52,56968.98,57088.11,0.3298,0,29,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100100,27,26194.74,11206.42,0.1467,0,4,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100101,61,37620.99,17547.24,0.5634,0,23,own,auto,auto applicant stable employment clean payment history,0
+100102,30,108096.25,30259.22,0.4865,0,0,rent,education,education applicant new employment clean payment history,0
+100103,60,25870.44,28033.76,0.1081,1,35,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100104,21,15303.55,13461.86,0.2153,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100105,60,17605.83,2837.84,0.3857,1,17,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100106,59,49811.96,18692.11,0.0366,1,25,mortgage,auto,auto applicant stable employment previous payment delay,0
+100107,59,49861.5,3156.89,0.0521,1,34,mortgage,auto,auto applicant stable employment previous payment delay,0
+100108,53,45950.23,34733.48,0.2925,2,10,rent,home,home applicant stable employment previous payment delay,0
+100109,44,95588.18,14915.53,0.5183,0,20,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100110,55,11270.47,25585.68,0.3032,0,28,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100111,34,60947.23,7432.58,0.5806,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100112,59,115704.06,4870.1,0.3766,0,27,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100113,48,26363.1,15827.28,0.3037,2,27,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100114,43,39779.48,13071.08,0.5463,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100115,45,,9705.99,0.1725,0,20,rent,auto,auto applicant stable employment clean payment history,0
+100116,48,29974.72,14115.52,0.4886,1,11,rent,home,home applicant stable employment previous payment delay,0
+100117,22,40968.38,80727.4,0.5728,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100118,27,107486.11,22981.43,0.2984,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100119,33,134667.31,26427.86,0.0967,0,0,mortgage,education,education applicant new employment clean payment history,0
+100120,26,40750.91,23122.44,0.0286,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100121,42,139774.14,34949.18,0.2342,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100122,53,49989.44,11807.07,0.2778,0,20,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100123,53,128608.74,3513.63,0.3416,1,32,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100124,44,46568.78,11818.47,0.3566,1,11,mortgage,auto,auto applicant stable employment previous payment delay,0
+100125,62,52684.78,22643.5,0.2766,1,31,mortgage,auto,auto applicant stable employment previous payment delay,0
+100126,48,59934.7,7112.65,0.2148,4,11,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100127,24,281635.66,11912.72,0.1606,1,0,own,education,education applicant new employment previous payment delay,0
+100128,58,78292.5,8521.52,0.1244,1,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100129,49,33223.23,35465.62,0.4163,0,18,rent,auto,auto applicant stable employment clean payment history,0
+100130,52,83528.97,21745.17,0.5502,1,16,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100131,48,40174.68,20404.31,0.1769,1,18,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100132,48,37445.33,20011.07,0.5,2,19,mortgage,auto,auto applicant stable employment previous payment delay,1
+100133,25,80799.88,13040.15,0.2708,0,0,mortgage,education,education applicant new employment clean payment history,0
+100134,48,49866.12,15190.29,0.5024,0,8,mortgage,auto,auto applicant stable employment clean payment history,0
+100135,59,57137.55,6183.44,0.563,0,38,rent,home,home applicant stable employment clean payment history,0
+100136,35,49399.32,3225.4,0.3803,0,10,rent,auto,auto applicant stable employment clean payment history,0
+100137,50,58989.85,14728.69,0.1458,1,20,rent,auto,auto applicant stable employment previous payment delay,0
+100138,22,61928.22,16491.39,0.1351,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100139,38,,29319.91,0.3417,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100140,42,70729.28,37099.85,0.1792,1,14,mortgage,home,home applicant stable employment previous payment delay,0
+100141,69,28563.62,37067.62,0.5609,0,43,mortgage,home,home applicant stable employment clean payment history,0
+100142,31,22175.33,6983.35,0.2633,1,5,mortgage,education,education applicant stable employment previous payment delay,0
+100143,34,47470.98,10625.67,0.4158,1,10,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100144,41,51338.16,18255.42,0.4198,1,5,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100145,69,33475.58,69267.98,0.6815,2,37,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100146,62,77425.19,34963.66,0.2468,0,37,mortgage,auto,auto applicant stable employment clean payment history,0
+100147,22,23430.73,27656.28,0.3711,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100148,32,39190.16,10383.13,0.4199,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100149,61,35536.63,7524.5,0.2941,0,31,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100150,23,47780.7,22310.0,0.2921,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100151,62,57146.61,6532.66,0.2118,0,26,own,auto,auto applicant stable employment clean payment history,0
+100152,34,28160.03,11441.66,0.4624,0,11,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100153,65,73010.28,12399.29,0.4569,0,25,own,auto,auto applicant stable employment clean payment history,0
+100154,35,50749.21,37623.83,0.4459,0,9,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100155,42,,10608.88,0.7183,1,22,rent,home,home applicant stable employment previous payment delay,1
+100156,53,16693.5,2736.64,0.4364,1,20,rent,home,home applicant stable employment previous payment delay,1
+100157,27,48689.78,18543.77,0.1844,0,0,mortgage,education,education applicant new employment clean payment history,0
+100158,48,43410.99,8481.44,0.3257,0,10,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100159,45,46310.27,13735.1,0.1377,2,18,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100160,59,,12627.62,0.2559,2,30,rent,home,home applicant stable employment previous payment delay,0
+100161,69,55495.54,11182.36,0.6832,2,35,rent,education,education applicant stable employment previous payment delay,0
+100162,53,82553.95,22330.78,0.4653,0,28,rent,auto,auto applicant stable employment clean payment history,0
+100163,41,26606.01,4932.68,0.2242,0,1,mortgage,auto,auto applicant new employment clean payment history,0
+100164,40,25730.07,9546.6,0.7413,1,13,rent,home,home applicant stable employment previous payment delay,1
+100165,41,26867.48,20839.9,0.1385,0,16,own,home,home applicant stable employment clean payment history,0
+100166,60,57463.44,8962.86,0.3588,0,38,own,auto,auto applicant stable employment clean payment history,0
+100167,36,97218.96,4695.1,0.5863,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100168,29,38667.83,20631.22,0.5688,1,9,mortgage,auto,auto applicant stable employment previous payment delay,0
+100169,37,12382.82,27722.83,0.1729,0,0,own,auto,auto applicant new employment clean payment history,0
+100170,22,19202.66,12974.65,0.2052,0,0,own,auto,auto applicant new employment clean payment history,0
+100171,26,31002.71,3734.8,0.2629,0,4,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100172,25,36071.17,21139.11,0.2859,0,3,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100173,58,39159.03,4541.77,0.494,0,15,rent,education,education applicant stable employment clean payment history,0
+100174,56,50072.12,16329.35,0.2182,0,33,mortgage,home,home applicant stable employment clean payment history,0
+100175,55,41296.77,7503.68,0.2975,0,25,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100176,43,87302.71,6286.15,0.2348,1,2,mortgage,home,home applicant new employment previous payment delay,1
+100177,56,33799.13,10024.21,0.426,0,33,mortgage,home,home applicant stable employment clean payment history,0
+100178,28,30507.42,11859.17,0.2992,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+100179,65,63791.9,8789.07,0.3013,4,36,rent,auto,auto applicant stable employment previous payment delay,0
+100180,45,21065.6,19587.7,0.6488,1,15,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100181,66,60738.34,9997.15,0.1057,1,23,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100182,28,51865.25,25263.71,0.1893,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100183,45,45202.45,16038.74,0.4058,3,18,rent,education,education applicant stable employment previous payment delay,0
+100184,55,117424.62,8489.52,0.2001,0,12,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100185,45,34814.38,7609.4,0.2998,0,11,mortgage,home,home applicant stable employment clean payment history,0
+100186,42,152232.46,4578.5,0.4503,0,20,mortgage,home,home applicant stable employment clean payment history,0
+100187,29,43304.54,16138.72,0.5061,1,0,mortgage,home,home applicant new employment previous payment delay,0
+100188,39,24285.65,10609.64,0.3228,1,13,rent,home,home applicant stable employment previous payment delay,0
+100189,32,50942.65,2858.56,0.4462,2,0,own,auto,auto applicant new employment previous payment delay,0
+100190,35,27121.04,9431.26,0.2416,0,0,own,home,home applicant new employment clean payment history,0
+100191,54,32420.11,7437.78,0.335,0,34,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100192,51,60984.09,37204.7,0.4058,0,12,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100193,50,66540.77,4416.9,0.4461,1,8,rent,home,home applicant stable employment previous payment delay,0
+100194,38,34815.14,5235.0,0.3902,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100195,68,84378.92,27487.32,0.0782,3,32,mortgage,auto,auto applicant stable employment previous payment delay,0
+100196,25,,32270.09,0.44,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100197,37,108008.58,8231.81,0.7482,0,14,own,auto,auto applicant stable employment clean payment history,0
+100198,26,65589.92,8858.6,0.4954,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100199,37,103765.19,19941.4,0.1642,0,7,mortgage,auto,auto applicant stable employment clean payment history,1
+100200,68,17423.25,2943.59,0.6306,0,40,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100201,38,41157.09,3984.73,0.456,2,0,mortgage,home,home applicant new employment previous payment delay,0
+100202,65,30428.87,11131.38,0.5697,0,28,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100203,45,52343.04,36586.29,0.2486,2,5,mortgage,home,home applicant stable employment previous payment delay,0
+100204,55,,10064.56,0.6605,2,13,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100205,43,44739.55,14265.64,0.3927,1,2,rent,auto,auto applicant new employment previous payment delay,0
+100206,34,138025.84,27916.22,0.4475,2,10,mortgage,home,home applicant stable employment previous payment delay,0
+100207,58,44651.99,52547.62,0.2063,1,34,mortgage,education,education applicant stable employment previous payment delay,0
+100208,68,61548.81,9182.44,0.3025,1,43,rent,auto,auto applicant stable employment previous payment delay,0
+100209,33,43141.98,13214.32,0.6313,0,0,mortgage,home,home applicant new employment clean payment history,0
+100210,59,51105.24,43666.47,0.5886,1,25,rent,auto,auto applicant stable employment previous payment delay,1
+100211,33,49183.29,4967.0,0.4157,3,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100212,56,62728.94,26054.03,0.3605,2,15,mortgage,home,home applicant stable employment previous payment delay,0
+100213,59,93052.5,6891.85,0.0065,1,19,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100214,43,,14279.88,0.2293,0,22,mortgage,auto,auto applicant stable employment clean payment history,0
+100215,57,58121.51,11410.6,0.3005,1,20,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100216,34,67795.48,7167.36,0.271,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100217,24,26030.51,7051.42,0.2929,0,0,mortgage,home,home applicant new employment clean payment history,0
+100218,25,,15989.21,0.2642,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,1
+100219,42,82220.44,25517.01,0.1149,0,3,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100220,65,78927.32,12279.32,0.6458,1,35,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100221,27,55071.38,13982.66,0.3261,2,3,rent,auto,auto applicant stable employment previous payment delay,1
+100222,43,79818.99,19365.79,0.2305,0,15,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100223,55,64210.48,7104.25,0.3112,3,29,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100224,30,94861.05,21607.59,0.2601,3,0,mortgage,education,education applicant new employment previous payment delay,0
+100225,56,57477.42,22755.75,0.1402,1,32,mortgage,education,education applicant stable employment previous payment delay,0
+100226,35,40310.45,72573.64,0.1333,2,12,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100227,60,58965.79,10462.29,0.1564,0,26,rent,home,home applicant stable employment clean payment history,0
+100228,49,9780.77,9919.39,0.2688,1,15,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100229,47,60511.41,22022.67,0.3386,1,13,own,education,education applicant stable employment previous payment delay,0
+100230,29,6590.42,22752.21,0.4112,1,6,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100231,43,18998.12,9435.11,0.314,1,11,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100232,62,62847.9,10279.88,0.2594,1,19,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100233,21,63744.69,18991.28,0.2681,2,0,mortgage,home,home applicant new employment previous payment delay,0
+100234,58,25865.47,7801.49,0.3212,0,19,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100235,45,33134.95,10230.75,0.2283,1,22,own,auto,auto applicant stable employment previous payment delay,0
+100236,56,104171.88,14160.83,0.304,0,31,rent,home,home applicant stable employment clean payment history,0
+100237,53,37563.32,25523.63,0.5267,1,11,mortgage,home,home applicant stable employment previous payment delay,0
+100238,42,168317.3,9018.3,0.4049,2,15,mortgage,auto,auto applicant stable employment previous payment delay,0
+100239,36,48969.07,4033.74,0.4114,0,3,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100240,51,61354.26,3843.78,0.2479,0,22,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100241,27,119286.2,5892.18,0.4264,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100242,49,52683.89,5689.86,0.5792,2,19,rent,auto,auto applicant stable employment previous payment delay,0
+100243,25,28246.1,12082.37,0.6985,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100244,52,46149.89,6168.6,0.445,1,12,own,auto,auto applicant stable employment previous payment delay,0
+100245,51,48070.03,8460.89,0.2244,1,18,rent,home,home applicant stable employment previous payment delay,0
+100246,25,23141.71,8077.55,0.4325,0,0,mortgage,home,home applicant new employment clean payment history,0
+100247,58,42586.49,10033.35,0.3549,2,18,rent,home,home applicant stable employment previous payment delay,0
+100248,41,32591.09,31559.43,0.7767,1,11,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100249,59,81503.14,20542.8,0.4334,0,19,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100250,23,49962.93,13500.53,0.1952,0,0,own,auto,auto applicant new employment clean payment history,0
+100251,29,41959.59,9900.42,0.6312,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100252,45,46239.97,10080.91,0.4727,1,14,rent,home,home applicant stable employment previous payment delay,0
+100253,30,55421.18,16531.7,0.0214,0,0,mortgage,education,education applicant new employment clean payment history,0
+100254,37,,19530.06,0.4585,0,14,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100255,53,28287.02,7406.02,0.4475,0,31,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100256,28,27642.97,13680.31,0.7324,3,6,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100257,54,,3566.88,0.1696,1,19,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100258,26,39074.08,15330.72,0.3376,0,0,mortgage,education,education applicant new employment clean payment history,0
+100259,29,22487.99,21925.31,0.2563,0,2,mortgage,education,education applicant new employment clean payment history,0
+100260,49,62573.49,11136.19,0.1337,2,14,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100261,59,63250.19,43509.85,0.2602,0,30,mortgage,education,education applicant stable employment clean payment history,0
+100262,29,,7534.1,0.5512,1,6,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100263,35,55615.37,15387.89,0.3624,0,2,rent,education,education applicant new employment clean payment history,0
+100264,66,73465.46,13052.23,0.7026,1,33,rent,auto,auto applicant stable employment previous payment delay,0
+100265,69,60229.2,12516.54,0.1188,2,46,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100266,49,69396.37,12402.96,0.5589,0,23,rent,home,home applicant stable employment clean payment history,0
+100267,42,22644.04,14322.95,0.689,1,17,rent,auto,auto applicant stable employment previous payment delay,1
+100268,37,58810.29,23182.97,0.2448,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100269,51,41504.58,32713.02,0.6741,0,25,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100270,49,37588.95,13340.2,0.3039,0,29,mortgage,home,home applicant stable employment clean payment history,0
+100271,35,79126.7,22696.26,0.4853,1,9,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100272,22,,8466.32,0.5705,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100273,28,131518.6,21979.62,0.4414,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100274,67,101027.13,8141.3,0.138,1,46,own,auto,auto applicant stable employment previous payment delay,0
+100275,41,46149.72,27144.48,0.2662,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100276,44,59515.74,56213.74,0.3457,1,16,mortgage,home,home applicant stable employment previous payment delay,0
+100277,43,74738.65,12340.55,0.5732,1,15,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100278,59,52399.27,3212.63,0.1646,2,39,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100279,24,52676.27,9355.81,0.5613,0,0,own,home,home applicant new employment clean payment history,0
+100280,25,77115.86,29754.0,0.7573,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100281,34,47448.23,19139.32,0.4078,2,0,mortgage,home,home applicant new employment previous payment delay,0
+100282,44,32823.24,15705.93,0.0405,0,5,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100283,53,39028.2,25735.7,0.651,1,20,own,home,home applicant stable employment previous payment delay,1
+100284,45,69470.03,18304.36,0.2633,0,23,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100285,42,49101.57,29481.59,0.2814,0,13,rent,auto,auto applicant stable employment clean payment history,0
+100286,66,59107.64,24285.27,0.6935,1,28,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100287,28,70865.83,35922.0,0.1761,1,0,own,education,education applicant new employment previous payment delay,0
+100288,49,39888.25,16868.74,0.0862,0,15,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100289,47,74305.22,24062.71,0.3338,1,15,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100290,44,60376.99,10942.04,0.8165,0,12,mortgage,home,home applicant stable employment clean payment history,1
+100291,60,24855.96,9036.71,0.2538,0,16,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100292,34,108365.78,40513.84,0.4523,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100293,67,37219.59,15375.54,0.3594,0,33,rent,auto,auto applicant stable employment clean payment history,0
+100294,37,19726.09,22542.83,0.4143,1,9,rent,auto,auto applicant stable employment previous payment delay,0
+100295,47,27590.48,14478.66,0.2777,1,15,mortgage,home,home applicant stable employment previous payment delay,0
+100296,46,27957.06,9124.92,0.28,0,9,rent,education,education applicant stable employment clean payment history,0
+100297,62,50447.85,13455.44,0.431,1,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100298,42,42166.54,33975.54,0.1813,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100299,34,40730.9,19166.25,0.5745,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100300,22,68929.26,4392.01,0.2056,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100301,38,59096.76,11615.45,0.8044,0,18,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100302,61,58327.35,42552.38,0.4667,1,35,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100303,21,61414.77,11626.38,0.6293,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100304,64,68794.16,4145.13,0.3772,2,28,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100305,47,15376.96,45728.72,0.2873,2,9,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100306,27,40117.14,20817.62,0.2757,1,4,rent,home,home applicant stable employment previous payment delay,0
+100307,35,14777.85,12765.37,0.4361,0,11,rent,auto,auto applicant stable employment clean payment history,0
+100308,48,50002.73,10494.2,0.346,2,16,rent,education,education applicant stable employment previous payment delay,0
+100309,36,48896.05,26998.29,0.5888,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100310,26,87120.09,9392.91,0.5611,0,6,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100311,53,,28179.97,0.5383,2,12,rent,home,home applicant stable employment previous payment delay,1
+100312,53,54804.43,19004.42,0.5708,2,29,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100313,26,37227.44,15662.79,0.5104,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100314,34,64012.82,14685.04,0.3427,0,0,rent,home,home applicant new employment clean payment history,0
+100315,32,36667.47,11923.55,0.2365,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+100316,53,48983.27,26361.66,0.2776,2,12,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100317,56,84320.05,7612.35,0.4719,1,36,mortgage,home,home applicant stable employment previous payment delay,0
+100318,56,36070.32,4655.24,0.23,0,35,rent,home,home applicant stable employment clean payment history,0
+100319,66,76353.05,19918.14,0.5089,1,35,mortgage,auto,auto applicant stable employment previous payment delay,0
+100320,58,71151.79,20136.81,0.1637,1,25,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100321,36,28994.59,18254.31,0.4923,0,10,rent,auto,auto applicant stable employment clean payment history,0
+100322,26,83754.21,17413.89,0.4149,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100323,51,71984.89,10847.05,0.2286,0,25,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100324,65,51847.36,22289.34,0.171,1,22,own,home,home applicant stable employment previous payment delay,0
+100325,68,32232.23,12969.91,0.7142,3,44,rent,home,home applicant stable employment previous payment delay,0
+100326,32,30559.68,9733.96,0.4296,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100327,32,36471.47,10908.21,0.1999,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100328,22,66067.15,49682.89,0.6971,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100329,27,28981.3,4325.42,0.6575,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100330,48,62357.03,18487.72,0.5122,0,25,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100331,47,24761.23,4485.38,0.1987,0,14,rent,home,home applicant stable employment clean payment history,0
+100332,39,43816.35,12452.15,0.2715,1,4,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100333,36,52068.02,10078.32,0.0492,0,15,rent,home,home applicant stable employment clean payment history,0
+100334,61,188117.41,3445.18,0.2018,2,36,mortgage,auto,auto applicant stable employment previous payment delay,0
+100335,43,22982.23,17203.61,0.3108,2,16,mortgage,home,home applicant stable employment previous payment delay,0
+100336,60,110151.06,10435.57,0.4138,0,17,mortgage,home,home applicant stable employment clean payment history,0
+100337,68,53231.91,3413.58,0.5449,1,43,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100338,36,61460.17,23056.87,0.2361,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100339,30,52317.77,33953.73,0.0907,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100340,67,62604.96,35192.24,0.1395,1,24,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100341,52,45047.52,16870.5,0.5097,1,12,own,auto,auto applicant stable employment previous payment delay,0
+100342,35,109068.09,13765.73,0.6563,2,8,mortgage,home,home applicant stable employment previous payment delay,0
+100343,51,38137.02,31675.6,0.3034,0,18,mortgage,education,education applicant stable employment clean payment history,0
+100344,46,91375.17,39876.77,0.4003,2,9,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100345,65,34392.65,27912.21,0.635,1,44,mortgage,home,home applicant stable employment previous payment delay,0
+100346,33,47422.95,7244.52,0.3257,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100347,69,27185.0,15227.74,0.3148,1,38,mortgage,education,education applicant stable employment previous payment delay,0
+100348,66,62960.51,17777.44,0.5326,0,46,mortgage,home,home applicant stable employment clean payment history,0
+100349,29,108534.06,4120.58,0.5525,1,0,rent,home,home applicant new employment previous payment delay,1
+100350,29,46978.91,18125.67,0.3373,2,3,own,auto,auto applicant stable employment previous payment delay,0
+100351,47,43989.79,58538.78,0.516,0,6,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100352,23,26554.66,20250.98,0.2329,0,0,mortgage,home,home applicant new employment clean payment history,0
+100353,35,43212.67,34812.04,0.3829,2,2,mortgage,auto,auto applicant new employment previous payment delay,0
+100354,42,20413.73,15046.41,0.4156,0,13,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100355,68,29670.75,12738.8,0.2118,0,26,mortgage,education,education applicant stable employment clean payment history,0
+100356,69,55532.98,17116.98,0.2358,0,26,mortgage,education,education applicant stable employment clean payment history,0
+100357,28,101261.06,7861.34,0.2925,1,0,own,education,education applicant new employment previous payment delay,0
+100358,64,229823.29,7140.56,0.557,1,23,own,auto,auto applicant stable employment previous payment delay,0
+100359,25,,30427.37,0.6109,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,1
+100360,57,107949.1,32598.53,0.6103,1,30,rent,home,home applicant stable employment previous payment delay,0
+100361,62,56053.61,7014.82,0.5764,1,19,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100362,64,45107.95,25064.29,0.2701,1,31,mortgage,auto,auto applicant stable employment previous payment delay,0
+100363,31,62188.6,12625.53,0.7362,2,3,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100364,64,50718.91,16661.83,0.0519,1,40,own,auto,auto applicant stable employment previous payment delay,0
+100365,26,52089.45,18018.28,0.5533,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100366,46,39160.22,25497.3,0.4235,1,20,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100367,44,22720.88,14097.7,0.1436,3,8,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100368,36,20973.31,33409.82,0.3139,1,15,own,auto,auto applicant stable employment previous payment delay,0
+100369,22,70212.71,16335.87,0.4099,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100370,58,42100.5,20044.69,0.1563,0,22,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100371,37,35318.11,7772.75,0.3491,3,4,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100372,53,49250.66,54346.11,0.1958,0,17,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100373,41,75903.09,18131.14,0.4637,1,0,mortgage,education,education applicant new employment previous payment delay,0
+100374,39,54133.05,21235.9,0.4793,1,0,rent,home,home applicant new employment previous payment delay,0
+100375,64,34172.27,4697.0,0.109,0,34,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100376,25,96226.6,7826.29,0.3927,3,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100377,57,116838.98,29870.43,0.4799,0,14,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100378,57,,16098.47,0.062,2,33,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100379,39,83743.59,3850.83,0.4753,1,11,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100380,33,97059.36,26236.02,0.5725,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100381,21,91267.92,9381.93,0.6948,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100382,66,68717.18,33434.92,0.4536,0,43,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100383,67,68124.41,12618.34,0.1796,2,36,rent,auto,auto applicant stable employment previous payment delay,0
+100384,32,65239.04,15261.05,0.4268,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100385,22,26808.23,28747.91,0.4391,3,0,mortgage,home,home applicant new employment previous payment delay,0
+100386,27,72070.33,7454.92,0.5264,3,0,own,home,home applicant new employment previous payment delay,0
+100387,24,23255.62,7006.89,0.6874,1,1,rent,education,education applicant new employment previous payment delay,1
+100388,61,31665.1,11757.85,0.3929,1,40,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100389,64,100404.35,22871.85,0.4115,0,37,mortgage,auto,auto applicant stable employment clean payment history,0
+100390,28,77817.46,5624.74,0.3812,0,5,rent,auto,auto applicant stable employment clean payment history,0
+100391,57,111087.01,4517.79,0.349,1,16,mortgage,education,education applicant stable employment previous payment delay,0
+100392,29,42217.03,22820.59,0.4547,1,3,rent,auto,auto applicant stable employment previous payment delay,0
+100393,38,26010.7,9027.8,0.213,0,3,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100394,50,42948.61,10353.22,0.5663,0,27,mortgage,education,education applicant stable employment clean payment history,0
+100395,56,51850.36,3996.1,0.4563,2,25,rent,auto,auto applicant stable employment previous payment delay,0
+100396,63,51197.39,8592.66,0.4141,1,20,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100397,23,91447.86,13294.18,0.1891,3,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100398,30,40187.1,24458.81,0.1599,1,3,mortgage,education,education applicant stable employment previous payment delay,0
+100399,34,59493.3,8092.56,0.5839,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100400,36,28460.01,39233.82,0.7183,0,4,rent,auto,auto applicant stable employment clean payment history,1
+100401,69,62797.75,8561.57,0.4567,0,44,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100402,59,49104.68,8569.72,0.7906,0,15,mortgage,auto,auto applicant stable employment clean payment history,0
+100403,36,32454.77,36289.45,0.5827,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100404,68,43057.59,15328.19,0.186,2,34,rent,auto,auto applicant stable employment previous payment delay,0
+100405,45,44298.38,9331.81,0.407,1,25,mortgage,home,home applicant stable employment previous payment delay,0
+100406,45,42252.33,12078.27,0.2937,0,15,rent,education,education applicant stable employment clean payment history,0
+100407,42,129863.31,32192.79,0.458,0,10,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100408,28,46437.13,34649.27,0.3867,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100409,66,42866.98,7856.41,0.5414,3,28,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100410,21,15466.04,12996.27,0.5387,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100411,29,29977.01,14166.03,0.2441,2,0,mortgage,education,education applicant new employment previous payment delay,0
+100412,32,42417.22,7037.05,0.3788,0,8,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100413,34,33616.79,12884.81,0.4399,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100414,27,104813.64,13406.03,0.446,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100415,21,44769.58,28032.96,0.5955,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100416,54,99572.8,29284.87,0.1839,3,24,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100417,68,50713.0,10786.1,0.2173,0,38,rent,home,home applicant stable employment clean payment history,0
+100418,26,50034.86,11625.2,0.2197,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100419,35,46684.24,20574.14,0.5898,2,3,rent,auto,auto applicant stable employment previous payment delay,0
+100420,45,49123.26,9132.8,0.5495,1,24,mortgage,home,home applicant stable employment previous payment delay,0
+100421,66,126163.91,19586.9,0.2325,1,28,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100422,55,13687.17,12617.76,0.3691,1,20,rent,home,home applicant stable employment previous payment delay,1
+100423,58,16303.74,7114.5,0.1156,1,21,mortgage,auto,auto applicant stable employment previous payment delay,0
+100424,49,36361.15,7172.83,0.1385,1,12,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100425,41,49414.06,34220.77,0.2119,0,17,mortgage,auto,auto applicant stable employment clean payment history,0
+100426,30,71650.64,12068.16,0.5767,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100427,63,63589.14,38802.12,0.5015,0,19,own,home,home applicant stable employment clean payment history,0
+100428,60,39682.47,9567.59,0.2293,0,37,mortgage,auto,auto applicant stable employment clean payment history,0
+100429,22,85860.06,16143.67,0.2613,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100430,56,86388.3,63274.64,0.1687,3,30,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100431,25,54243.14,6719.03,0.2277,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100432,57,83238.2,3891.0,0.2773,0,14,own,auto,auto applicant stable employment clean payment history,0
+100433,61,56951.48,30831.24,0.4261,2,35,own,home,home applicant stable employment previous payment delay,1
+100434,27,35996.76,7805.42,0.3478,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100435,42,71955.22,13181.12,0.0649,0,16,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100436,27,52095.68,9128.47,0.1777,1,7,rent,education,education applicant stable employment previous payment delay,0
+100437,48,49056.94,15903.68,0.5421,2,23,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100438,66,110207.97,7202.27,0.4009,2,45,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100439,24,12733.87,11885.08,0.3049,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100440,40,22477.58,17896.85,0.4523,0,1,rent,home,home applicant new employment clean payment history,0
+100441,68,25517.28,6936.82,0.2671,0,44,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100442,35,40143.13,8475.59,0.5508,0,1,rent,auto,auto applicant new employment clean payment history,0
+100443,27,42615.17,10659.44,0.4265,0,2,rent,auto,auto applicant new employment clean payment history,0
+100444,44,21396.25,5277.83,0.2811,1,10,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100445,45,28514.36,10151.08,0.774,1,3,mortgage,home,home applicant stable employment previous payment delay,1
+100446,53,30532.2,14432.21,0.3539,1,12,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100447,36,189393.71,10304.06,0.5877,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100448,67,132052.93,11199.29,0.5621,1,41,mortgage,home,home applicant stable employment previous payment delay,0
+100449,46,39086.71,13188.02,0.1827,2,22,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100450,35,40136.01,8723.42,0.2641,0,11,mortgage,education,education applicant stable employment clean payment history,0
+100451,68,26054.29,20935.27,0.6844,0,45,mortgage,home,home applicant stable employment clean payment history,0
+100452,66,17163.29,33975.19,0.2923,2,31,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100453,45,45968.69,9878.86,0.4146,0,9,mortgage,education,education applicant stable employment clean payment history,0
+100454,22,28315.97,18313.23,0.2509,0,0,mortgage,home,home applicant new employment clean payment history,0
+100455,50,46785.67,11432.88,0.4796,1,28,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100456,48,20330.69,16942.27,0.253,0,22,mortgage,home,home applicant stable employment clean payment history,0
+100457,28,32238.42,36966.11,0.5676,1,0,rent,education,education applicant new employment previous payment delay,0
+100458,52,53196.34,18594.64,0.4465,1,15,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100459,62,59958.94,4218.69,0.4799,1,32,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100460,26,61673.5,17945.54,0.5832,0,3,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100461,56,23711.87,29773.13,0.415,0,24,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100462,27,78439.05,11567.59,0.3115,3,3,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100463,57,31567.51,25518.59,0.144,0,24,mortgage,home,home applicant stable employment clean payment history,0
+100464,41,69429.83,8530.68,0.5626,0,0,rent,education,education applicant new employment clean payment history,0
+100465,21,48734.8,5086.78,0.5966,2,0,rent,auto,auto applicant new employment previous payment delay,0
+100466,68,22993.96,14643.62,0.7475,1,46,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100467,29,41195.79,4265.4,0.4949,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100468,50,59931.05,11431.74,0.1928,0,30,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100469,29,68674.34,30836.29,0.676,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100470,66,45363.21,3860.89,0.2961,0,27,mortgage,home,home applicant stable employment clean payment history,0
+100471,57,113831.94,5815.76,0.2759,1,27,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100472,60,85317.16,6830.68,0.4748,1,31,mortgage,auto,auto applicant stable employment previous payment delay,0
+100473,42,42567.24,12821.03,0.2406,0,13,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100474,43,74055.27,10533.16,0.488,0,14,mortgage,home,home applicant stable employment clean payment history,0
+100475,52,142000.58,33171.24,0.3063,0,12,mortgage,education,education applicant stable employment clean payment history,0
+100476,59,144100.54,24842.88,0.6202,1,20,rent,auto,auto applicant stable employment previous payment delay,0
+100477,62,24949.28,18433.55,0.5123,1,37,rent,education,education applicant stable employment previous payment delay,0
+100478,21,29448.75,14686.14,0.1583,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100479,53,110935.62,17250.55,0.5515,0,20,mortgage,home,home applicant stable employment clean payment history,0
+100480,26,27390.33,7629.0,0.3206,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100481,35,23685.12,23322.8,0.7913,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100482,61,37518.64,6484.51,0.3153,1,34,rent,auto,auto applicant stable employment previous payment delay,0
+100483,33,61767.01,22994.15,0.4918,0,1,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100484,60,46336.34,28882.54,0.3461,0,38,own,education,education applicant stable employment clean payment history,0
+100485,43,34275.63,15322.26,0.2995,0,12,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100486,32,33832.7,11913.91,0.3405,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100487,37,33130.67,17330.12,0.5997,1,10,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100488,47,30220.32,2079.77,0.3255,0,20,rent,education,education applicant stable employment clean payment history,0
+100489,58,171939.52,16260.07,0.2236,1,27,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100490,50,57735.71,12410.77,0.5207,0,9,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100491,66,79835.02,12927.24,0.2727,1,31,rent,auto,auto applicant stable employment previous payment delay,0
+100492,63,37459.19,21146.85,0.581,0,21,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100493,57,44255.01,12725.97,0.4877,0,36,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100494,50,33108.5,6366.88,0.4496,1,9,mortgage,education,education applicant stable employment previous payment delay,0
+100495,35,11402.19,12186.55,0.5261,2,14,rent,auto,auto applicant stable employment previous payment delay,0
+100496,41,22973.46,13959.44,0.6736,0,13,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100497,26,18108.92,14396.02,0.4457,1,0,mortgage,home,home applicant new employment previous payment delay,0
+100498,39,14223.05,14842.46,0.2989,2,14,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100499,66,25401.22,26254.43,0.6223,1,22,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100500,41,101592.56,6595.07,0.5104,1,0,mortgage,home,home applicant new employment previous payment delay,0
+100501,26,47837.26,14976.02,0.4599,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100502,52,99688.95,30898.23,0.13,1,21,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100503,68,61453.77,4326.45,0.5158,1,29,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100504,63,75388.3,15014.48,0.3543,1,26,own,auto,auto applicant stable employment previous payment delay,0
+100505,34,29866.92,9131.67,0.0611,0,2,mortgage,home,home applicant new employment clean payment history,0
+100506,43,65393.17,10499.03,0.0306,1,3,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100507,47,73188.44,7419.56,0.2632,0,23,mortgage,education,education applicant stable employment clean payment history,0
+100508,33,35697.79,11965.61,0.0665,1,7,rent,auto,auto applicant stable employment previous payment delay,0
+100509,34,66685.79,44214.86,0.3993,0,14,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100510,32,66930.05,5873.0,0.1367,0,10,rent,education,education applicant stable employment clean payment history,0
+100511,69,36233.74,6246.36,0.3043,2,45,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100512,57,26435.88,5731.56,0.3257,0,22,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100513,62,25558.61,41061.32,0.1947,1,21,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100514,61,51409.49,9891.98,0.3105,2,27,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100515,67,58680.07,13138.93,0.2997,1,36,mortgage,auto,auto applicant stable employment previous payment delay,0
+100516,26,31701.23,10282.42,0.5682,1,0,rent,home,home applicant new employment previous payment delay,0
+100517,64,49742.85,7230.95,0.7011,4,42,own,education,education applicant stable employment previous payment delay,0
+100518,24,67090.34,11466.12,0.614,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100519,44,68871.99,66029.6,0.1795,0,21,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100520,50,115097.41,33019.25,0.5695,0,11,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100521,38,98946.98,7673.98,0.6129,0,8,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100522,28,28262.46,20351.77,0.0813,0,0,mortgage,education,education applicant new employment clean payment history,0
+100523,30,123744.27,7781.55,0.2929,1,10,rent,auto,auto applicant stable employment previous payment delay,0
+100524,61,36605.83,4210.6,0.5312,2,35,own,auto,auto applicant stable employment previous payment delay,0
+100525,36,87088.49,25917.72,0.2696,1,16,rent,auto,auto applicant stable employment previous payment delay,0
+100526,36,50888.52,28397.61,0.5756,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100527,66,39078.11,26368.73,0.4599,0,34,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100528,28,18138.04,9843.71,0.4999,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100529,65,44606.71,11987.21,0.7085,0,31,mortgage,auto,auto applicant stable employment clean payment history,0
+100530,66,20792.33,21749.53,0.5828,1,23,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100531,50,83450.97,17231.12,0.1698,0,11,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100532,29,112897.54,10343.73,0.2424,1,6,mortgage,home,home applicant stable employment previous payment delay,0
+100533,28,31624.86,4663.88,0.4483,3,6,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100534,34,57877.5,14386.12,0.2222,1,0,mortgage,home,home applicant new employment previous payment delay,0
+100535,49,32893.64,26939.7,0.4501,2,23,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100536,28,34694.39,6133.79,0.4471,2,0,mortgage,home,home applicant new employment previous payment delay,0
+100537,43,75054.67,20235.5,0.1643,1,8,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100538,26,47992.69,16572.54,0.4008,1,0,rent,education,education applicant new employment previous payment delay,1
+100539,47,127619.24,21754.95,0.2444,0,21,rent,auto,auto applicant stable employment clean payment history,0
+100540,22,37600.48,23547.72,0.3007,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100541,55,84934.44,8506.6,0.4239,3,22,mortgage,auto,auto applicant stable employment previous payment delay,0
+100542,23,51718.84,4670.29,0.6036,0,3,mortgage,auto,auto applicant stable employment clean payment history,0
+100543,30,,9444.73,0.1728,2,3,mortgage,home,home applicant stable employment previous payment delay,0
+100544,29,38332.88,23811.71,0.5577,0,0,mortgage,education,education applicant new employment clean payment history,0
+100545,61,47702.67,9392.79,0.4491,0,36,mortgage,auto,auto applicant stable employment clean payment history,0
+100546,23,,8508.93,0.4091,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100547,42,30951.25,4089.27,0.3064,3,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100548,49,70554.79,41740.24,0.4365,1,22,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100549,46,70097.12,22850.17,0.1844,3,4,rent,home,home applicant stable employment previous payment delay,0
+100550,54,67945.08,22035.99,0.2956,0,11,mortgage,education,education applicant stable employment clean payment history,0
+100551,60,114157.13,25059.83,0.5415,0,24,own,home,home applicant stable employment clean payment history,0
+100552,40,108786.19,19435.58,0.4508,1,17,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100553,61,39885.99,11397.92,0.4812,4,36,rent,education,education applicant stable employment previous payment delay,0
+100554,36,60185.02,12010.7,0.8583,2,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100555,69,34787.72,10118.12,0.2849,0,49,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100556,45,49654.56,74056.34,0.494,2,13,rent,education,education applicant stable employment previous payment delay,0
+100557,57,35247.07,19174.62,0.2164,0,23,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100558,63,,9882.59,0.7137,2,23,mortgage,home,home applicant stable employment previous payment delay,1
+100559,59,59876.18,18080.2,0.3322,0,17,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100560,62,43481.2,6925.29,0.3763,2,35,own,education,education applicant stable employment previous payment delay,0
+100561,47,94512.77,35522.78,0.1038,0,15,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100562,23,14856.04,8693.28,0.4173,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100563,45,16191.53,18503.32,0.1641,1,1,mortgage,home,home applicant new employment previous payment delay,0
+100564,29,75940.94,26712.46,0.751,1,0,own,education,education applicant new employment previous payment delay,1
+100565,64,50678.53,17155.94,0.3368,0,41,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100566,32,56260.36,14205.8,0.2084,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100567,32,,13453.86,0.3766,0,0,mortgage,education,education applicant new employment clean payment history,0
+100568,33,48398.37,12878.48,0.2657,0,9,rent,auto,auto applicant stable employment clean payment history,0
+100569,52,147551.15,9183.34,0.0384,1,28,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100570,48,77134.8,9974.99,0.3699,0,23,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100571,67,53816.67,34952.1,0.1887,1,29,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100572,41,38504.11,12449.69,0.3758,2,0,own,home,home applicant new employment previous payment delay,1
+100573,34,39457.72,8016.3,0.6615,1,3,rent,home,home applicant stable employment previous payment delay,0
+100574,23,15198.33,9551.05,0.6063,2,1,own,auto,auto applicant new employment previous payment delay,0
+100575,21,56483.41,27316.36,0.6262,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100576,39,78043.04,20726.0,0.4004,2,4,mortgage,auto,auto applicant stable employment previous payment delay,0
+100577,66,20607.48,19229.75,0.3738,3,32,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100578,46,34071.64,11300.6,0.1465,2,25,mortgage,education,education applicant stable employment previous payment delay,0
+100579,64,25936.19,19393.35,0.4628,2,20,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100580,25,,8792.77,0.634,1,4,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100581,25,50484.16,11285.24,0.4336,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100582,61,15577.44,25093.72,0.8319,0,27,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100583,26,68723.65,23582.98,0.386,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,1
+100584,23,74207.48,7056.88,0.6149,1,0,rent,home,home applicant new employment previous payment delay,1
+100585,40,42697.41,7661.08,0.2829,3,11,mortgage,education,education applicant stable employment previous payment delay,0
+100586,66,12526.61,14337.82,0.3068,1,32,rent,home,home applicant stable employment previous payment delay,1
+100587,54,28338.31,41027.02,0.2646,1,25,mortgage,home,home applicant stable employment previous payment delay,0
+100588,25,96577.02,3846.36,0.2196,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100589,62,10637.1,16009.16,0.6546,0,26,own,auto,auto applicant stable employment clean payment history,0
+100590,62,40492.1,5462.01,0.1339,3,24,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100591,60,,8845.68,0.1903,1,37,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100592,65,76306.52,10541.99,0.7657,3,21,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100593,32,33815.93,10164.63,0.5984,1,10,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100594,68,61216.66,9443.03,0.2923,2,42,mortgage,home,home applicant stable employment previous payment delay,0
+100595,36,66903.28,13422.46,0.4556,0,8,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100596,60,134581.36,9434.08,0.328,0,32,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100597,49,43843.51,5163.67,0.5778,0,21,rent,auto,auto applicant stable employment clean payment history,0
+100598,59,60284.14,22179.31,0.2428,0,31,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100599,51,21659.93,21793.5,0.2005,0,21,own,home,home applicant stable employment clean payment history,0
+100600,52,94346.31,23110.98,0.3065,1,13,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100601,51,32264.41,4907.51,0.6511,0,11,rent,education,education applicant stable employment clean payment history,0
+100602,59,36011.2,16224.81,0.1349,1,31,mortgage,auto,auto applicant stable employment previous payment delay,0
+100603,57,48424.62,20731.02,0.5644,0,31,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100604,27,20752.33,6834.36,0.3425,1,0,mortgage,education,education applicant new employment previous payment delay,0
+100605,61,55593.61,13439.62,0.2502,0,40,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100606,47,83458.64,12387.3,0.6525,1,16,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100607,36,57590.54,44240.59,0.1902,0,11,rent,home,home applicant stable employment clean payment history,0
+100608,46,20457.53,46673.06,0.5379,0,11,rent,auto,auto applicant stable employment clean payment history,1
+100609,68,45793.84,4528.6,0.63,0,47,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100610,63,73726.38,67579.0,0.428,1,23,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100611,61,17450.2,7369.49,0.8406,0,35,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100612,43,27143.11,25271.63,0.1739,0,11,mortgage,home,home applicant stable employment clean payment history,0
+100613,59,79387.72,25105.03,0.2195,1,25,mortgage,education,education applicant stable employment previous payment delay,0
+100614,39,56871.66,6993.95,0.4908,1,8,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100615,54,61487.2,18409.54,0.621,1,23,rent,education,education applicant stable employment previous payment delay,1
+100616,52,136314.79,12457.81,0.7279,0,26,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100617,33,63430.75,19154.91,0.7014,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100618,34,70392.25,15520.81,0.5015,2,2,own,education,education applicant new employment previous payment delay,0
+100619,23,217708.01,29074.61,0.6497,0,0,own,auto,auto applicant new employment clean payment history,0
+100620,27,43582.35,14030.79,0.1206,1,1,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100621,42,31607.97,11978.66,0.2101,2,12,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100622,44,62024.7,27240.0,0.1333,2,3,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100623,29,62407.77,19482.22,0.4041,0,0,mortgage,home,home applicant new employment clean payment history,0
+100624,41,,21497.22,0.458,1,12,mortgage,education,education applicant stable employment previous payment delay,1
+100625,50,27783.06,8673.42,0.1769,0,21,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100626,32,174628.2,6772.19,0.4968,1,9,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100627,37,58674.7,9237.08,0.3392,1,4,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100628,39,32769.16,8923.7,0.3712,0,14,rent,home,home applicant stable employment clean payment history,0
+100629,45,,22270.75,0.4619,1,5,rent,home,home applicant stable employment previous payment delay,0
+100630,38,46164.67,25194.72,0.386,1,5,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100631,57,42655.66,12078.29,0.3664,1,32,mortgage,auto,auto applicant stable employment previous payment delay,0
+100632,37,66786.09,33863.65,0.1211,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100633,42,24087.9,32516.57,0.1583,0,2,rent,home,home applicant new employment clean payment history,0
+100634,39,59512.7,15649.74,0.1085,0,12,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100635,29,140382.36,7830.41,0.2228,0,6,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100636,54,63347.94,37197.43,0.5898,1,28,mortgage,home,home applicant stable employment previous payment delay,0
+100637,32,39858.2,12840.23,0.2412,0,3,rent,home,home applicant stable employment clean payment history,0
+100638,35,37089.61,14501.5,0.3094,1,5,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100639,59,,10713.47,0.4538,0,19,mortgage,auto,auto applicant stable employment clean payment history,0
+100640,67,42630.3,7492.34,0.3648,0,23,mortgage,home,home applicant stable employment clean payment history,0
+100641,53,39823.26,5142.96,0.2668,0,15,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100642,65,81143.24,20158.16,0.4528,2,24,rent,education,education applicant stable employment previous payment delay,0
+100643,62,18896.56,8028.79,0.4357,1,39,mortgage,education,education applicant stable employment previous payment delay,0
+100644,44,78755.23,97606.1,0.5545,1,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100645,58,39782.1,6594.9,0.2659,0,16,mortgage,education,education applicant stable employment clean payment history,0
+100646,37,60314.11,5899.96,0.3295,0,2,mortgage,auto,auto applicant new employment clean payment history,0
+100647,43,26374.6,18612.53,0.341,0,18,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100648,47,101798.14,36100.2,0.2282,1,8,own,home,home applicant stable employment previous payment delay,1
+100649,68,97255.73,13932.55,0.0546,0,44,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100650,62,83097.91,19379.24,0.4542,0,23,mortgage,home,home applicant stable employment clean payment history,0
+100651,44,21309.0,4030.7,0.6408,5,2,rent,education,education applicant new employment previous payment delay,0
+100652,52,77343.87,8600.86,0.4013,0,20,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100653,30,61247.01,6648.52,0.3526,0,0,mortgage,home,home applicant new employment clean payment history,0
+100654,60,20274.13,3898.01,0.2421,0,22,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100655,48,48370.07,14415.18,0.6265,1,6,own,home,home applicant stable employment previous payment delay,0
+100656,47,59903.72,3109.33,0.096,0,13,mortgage,auto,auto applicant stable employment clean payment history,0
+100657,58,66558.82,5656.57,0.602,1,31,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100658,52,54040.75,9422.2,0.6243,0,27,own,home,home applicant stable employment clean payment history,0
+100659,24,57536.64,7782.74,0.3498,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100660,35,110247.85,17286.23,0.2238,1,14,mortgage,auto,auto applicant stable employment previous payment delay,0
+100661,29,96212.89,16295.22,0.5036,0,0,rent,auto,auto applicant new employment clean payment history,0
+100662,57,10128.61,23884.12,0.5056,0,28,rent,auto,auto applicant stable employment clean payment history,0
+100663,22,41167.68,21786.58,0.4251,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100664,30,44776.64,28043.95,0.1031,0,9,own,home,home applicant stable employment clean payment history,0
+100665,50,18701.25,13343.08,0.6575,2,22,mortgage,home,home applicant stable employment previous payment delay,0
+100666,55,51627.03,16272.85,0.3127,0,26,rent,auto,auto applicant stable employment clean payment history,0
+100667,45,97422.92,18629.17,0.4948,0,23,rent,home,home applicant stable employment clean payment history,0
+100668,63,26967.5,14648.26,0.0743,1,23,mortgage,auto,auto applicant stable employment previous payment delay,0
+100669,66,58983.94,10319.84,0.1063,3,32,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100670,27,29622.73,10763.46,0.1448,3,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100671,67,33875.54,7852.5,0.5232,3,27,rent,education,education applicant stable employment previous payment delay,0
+100672,51,110477.43,17571.81,0.6344,1,31,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100673,52,36373.41,12567.76,0.0999,2,11,rent,education,education applicant stable employment previous payment delay,0
+100674,25,63209.94,8681.39,0.4187,0,4,mortgage,home,home applicant stable employment clean payment history,0
+100675,51,17515.3,8686.63,0.6665,0,10,rent,education,education applicant stable employment clean payment history,0
+100676,56,136526.59,6082.92,0.0635,2,20,mortgage,home,home applicant stable employment previous payment delay,0
+100677,49,68285.92,25241.55,0.6524,0,9,mortgage,auto,auto applicant stable employment clean payment history,0
+100678,25,44339.23,14060.17,0.0249,2,0,own,auto,auto applicant new employment previous payment delay,0
+100679,46,67275.44,7624.94,0.3724,0,22,mortgage,home,home applicant stable employment clean payment history,0
+100680,66,22575.02,22596.63,0.2386,0,43,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100681,56,93938.15,9280.85,0.3194,0,34,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100682,27,41019.73,5354.94,0.4188,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100683,68,43816.33,25946.56,0.561,1,35,mortgage,education,education applicant stable employment previous payment delay,0
+100684,67,37406.11,9422.79,0.6766,0,42,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100685,29,35619.26,10241.63,0.5481,0,6,mortgage,auto,auto applicant stable employment clean payment history,0
+100686,60,71830.81,13722.16,0.3507,0,39,mortgage,home,home applicant stable employment clean payment history,0
+100687,40,56429.58,28076.35,0.1876,0,14,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100688,50,70154.94,13534.87,0.314,1,12,rent,education,education applicant stable employment previous payment delay,0
+100689,42,48784.26,6127.69,0.2209,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100690,59,65007.63,19025.21,0.4653,0,24,mortgage,home,home applicant stable employment clean payment history,0
+100691,69,38934.39,9747.41,0.1036,0,25,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100692,59,167100.8,45576.64,0.3031,1,30,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100693,66,20694.81,13350.01,0.2423,1,38,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100694,67,98077.72,3125.12,0.4718,2,30,rent,auto,auto applicant stable employment previous payment delay,0
+100695,25,104021.11,16853.06,0.6945,0,2,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,1
+100696,33,30678.36,47286.9,0.3964,0,0,mortgage,auto,auto applicant new employment clean payment history,1
+100697,56,167058.69,37210.57,0.3001,0,17,rent,home,home applicant stable employment clean payment history,0
+100698,49,84754.97,43919.79,0.7197,1,29,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100699,23,,6885.38,0.3588,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100700,25,49782.17,24170.76,0.2189,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100701,46,43500.41,8355.74,0.1533,1,8,rent,auto,auto applicant stable employment previous payment delay,0
+100702,51,43687.84,15456.55,0.3132,1,26,mortgage,home,home applicant stable employment previous payment delay,0
+100703,29,60766.37,5840.55,0.5132,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,1
+100704,29,105942.57,8787.66,0.3631,0,0,own,home,home applicant new employment clean payment history,0
+100705,27,54161.35,8607.93,0.2082,2,0,mortgage,home,home applicant new employment previous payment delay,0
+100706,48,29694.17,23958.08,0.2506,0,18,rent,home,home applicant stable employment clean payment history,0
+100707,21,77144.45,22481.94,0.5819,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100708,49,81359.5,15993.42,0.5463,2,20,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100709,44,70267.36,5553.74,0.3649,0,21,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100710,43,73867.22,10909.99,0.4184,2,19,own,auto,auto applicant stable employment previous payment delay,0
+100711,54,42234.37,8225.75,0.5412,1,30,mortgage,home,home applicant stable employment previous payment delay,1
+100712,46,29409.0,23512.54,0.3137,1,6,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100713,56,30408.99,28733.53,0.4212,1,26,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100714,58,19940.24,26546.43,0.4041,0,29,own,auto,auto applicant stable employment clean payment history,0
+100715,66,55844.24,8177.22,0.6614,1,25,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100716,60,46821.75,2251.39,0.7198,1,18,own,home,home applicant stable employment previous payment delay,0
+100717,46,38484.34,4236.42,0.0721,1,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100718,45,9647.07,33659.73,0.2545,0,17,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100719,32,24685.6,10292.64,0.2224,1,2,rent,home,home applicant new employment previous payment delay,0
+100720,50,90804.34,8201.14,0.5896,0,10,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100721,27,,38860.33,0.4805,0,0,mortgage,home,home applicant new employment clean payment history,0
+100722,66,59773.96,30404.75,0.4296,1,33,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100723,62,,13573.73,0.51,2,37,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100724,26,108151.47,11040.08,0.8571,0,0,mortgage,home,home applicant new employment clean payment history,0
+100725,59,45287.43,12260.45,0.1985,0,39,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100726,26,57498.96,15485.44,0.2624,0,0,rent,home,home applicant new employment clean payment history,0
+100727,56,176165.45,37798.73,0.2075,1,14,rent,auto,auto applicant stable employment previous payment delay,0
+100728,25,112875.65,17581.52,0.2025,0,0,own,education,education applicant new employment clean payment history,0
+100729,44,41414.61,21416.54,0.2437,0,17,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100730,53,35373.88,28567.52,0.2842,0,21,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100731,56,40984.54,6246.09,0.2374,0,13,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100732,41,,21821.7,0.5468,1,11,mortgage,education,education applicant stable employment previous payment delay,0
+100733,66,46264.34,11031.72,0.373,0,26,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100734,58,39443.15,2603.31,0.1465,0,24,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100735,31,109858.64,3349.91,0.1911,0,0,mortgage,auto,auto applicant new employment clean payment history,1
+100736,53,46036.26,6892.74,0.1997,0,19,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100737,56,173646.0,18869.37,0.941,0,31,own,home,home applicant stable employment clean payment history,1
+100738,37,51529.43,14385.41,0.2969,0,7,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100739,57,130865.47,15060.62,0.3743,0,30,mortgage,home,home applicant stable employment clean payment history,0
+100740,65,59666.48,47482.35,0.0757,1,27,own,auto,auto applicant stable employment previous payment delay,0
+100741,61,83252.07,5855.24,0.2841,0,26,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100742,58,32907.76,13123.61,0.6833,1,29,own,home,home applicant stable employment previous payment delay,1
+100743,52,30651.36,16283.1,0.2387,2,12,own,home,home applicant stable employment previous payment delay,0
+100744,34,63122.86,8278.54,0.6333,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100745,59,84432.21,13607.99,0.213,1,16,mortgage,education,education applicant stable employment previous payment delay,0
+100746,38,50118.28,4722.21,0.3636,0,3,mortgage,auto,auto applicant stable employment clean payment history,0
+100747,47,24160.73,33404.27,0.4229,1,5,mortgage,education,education applicant stable employment previous payment delay,1
+100748,36,23198.85,8577.95,0.2507,3,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100749,36,22361.03,50031.6,0.3551,1,8,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100750,28,18542.26,13080.68,0.5547,4,2,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100751,68,,26062.03,0.6137,0,28,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100752,28,91014.5,12904.78,0.6822,1,3,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100753,25,48660.42,13095.4,0.3151,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100754,66,14140.13,9139.68,0.5258,0,42,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100755,48,44138.24,14435.28,0.25,1,7,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100756,42,44822.28,16427.29,0.713,0,5,mortgage,auto,auto applicant stable employment clean payment history,0
+100757,57,155251.14,8024.32,0.2184,0,24,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100758,39,21995.08,12316.82,0.5027,0,8,rent,home,home applicant stable employment clean payment history,0
+100759,27,39542.34,8986.11,0.2875,0,0,own,auto,auto applicant new employment clean payment history,0
+100760,56,125269.03,59562.51,0.2419,0,27,mortgage,home,home applicant stable employment clean payment history,0
+100761,29,62786.04,12602.81,0.1512,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100762,48,66824.31,36475.68,0.5575,0,23,rent,home,home applicant stable employment clean payment history,0
+100763,67,52209.59,11764.54,0.1543,0,44,mortgage,auto,auto applicant stable employment clean payment history,0
+100764,66,58774.83,15812.2,0.567,1,24,own,auto,auto applicant stable employment previous payment delay,0
+100765,38,75183.36,5659.63,0.5582,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100766,59,31406.89,9990.63,0.41,0,28,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100767,51,79453.9,15318.98,0.7205,1,11,mortgage,home,home applicant stable employment previous payment delay,0
+100768,44,23036.8,37455.26,0.5969,4,9,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100769,27,58723.92,15433.39,0.0966,0,0,own,auto,auto applicant new employment clean payment history,0
+100770,39,54084.75,32840.51,0.4218,0,17,mortgage,home,home applicant stable employment clean payment history,1
+100771,52,34927.82,20261.42,0.5612,0,19,own,auto,auto applicant stable employment clean payment history,0
+100772,69,48412.97,38476.8,0.3037,0,47,mortgage,education,education applicant stable employment clean payment history,0
+100773,21,34808.01,12856.73,0.3471,1,0,mortgage,home,home applicant new employment previous payment delay,0
+100774,56,27188.91,63173.79,0.4508,0,35,mortgage,education,education applicant stable employment clean payment history,0
+100775,62,40356.67,9744.83,0.3479,1,30,mortgage,home,home applicant stable employment previous payment delay,0
+100776,67,26710.35,8117.68,0.2637,0,38,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100777,41,58544.28,6084.29,0.1523,0,18,rent,auto,auto applicant stable employment clean payment history,0
+100778,26,26041.66,60789.12,0.7417,1,0,mortgage,auto,auto applicant new employment previous payment delay,1
+100779,34,72517.8,22757.29,0.3318,1,9,mortgage,education,education applicant stable employment previous payment delay,0
+100780,62,25595.88,10751.73,0.4657,0,36,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100781,64,35901.62,30087.49,0.2738,1,22,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100782,52,34768.54,20889.46,0.5398,0,24,mortgage,auto,auto applicant stable employment clean payment history,0
+100783,27,101603.24,47953.3,0.3531,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100784,26,58786.03,4884.92,0.6067,0,6,mortgage,home,home applicant stable employment clean payment history,0
+100785,44,43632.01,11243.17,0.4266,1,17,mortgage,home,home applicant stable employment previous payment delay,0
+100786,49,64491.95,9890.81,0.0813,2,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100787,22,15383.4,3703.77,0.2142,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100788,54,47871.54,26614.53,0.4015,1,32,mortgage,auto,auto applicant stable employment previous payment delay,0
+100789,47,147065.42,11206.42,0.3447,1,4,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100790,21,52722.13,21606.73,0.5735,2,0,mortgage,auto,auto applicant new employment previous payment delay,1
+100791,25,50886.46,61935.68,0.5667,2,0,rent,auto,auto applicant new employment previous payment delay,1
+100792,43,66268.54,10618.91,0.4235,0,23,mortgage,home,home applicant stable employment clean payment history,0
+100793,56,80224.39,10160.37,0.2872,0,16,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100794,61,16340.36,14430.97,0.129,0,24,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100795,42,19432.85,25379.85,0.2136,1,2,rent,auto,auto applicant new employment previous payment delay,0
+100796,35,55031.46,9243.14,0.2678,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100797,68,33084.42,8865.08,0.3249,1,28,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100798,43,100872.63,26560.3,0.3524,1,8,rent,education,education applicant stable employment previous payment delay,0
+100799,36,41218.98,17087.72,0.1943,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100800,42,16915.88,3536.62,0.3866,1,20,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100801,21,24406.2,6023.93,0.1287,0,0,mortgage,education,education applicant new employment clean payment history,0
+100802,35,10804.07,35447.33,0.185,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100803,46,43097.96,17348.36,0.3403,0,17,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100804,66,,8140.22,0.2198,1,22,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100805,57,38814.36,11958.93,0.1361,0,25,own,auto,auto applicant stable employment clean payment history,0
+100806,59,88732.67,13475.17,0.6929,0,28,own,education,education applicant stable employment clean payment history,0
+100807,47,94767.89,21552.06,0.4587,1,20,mortgage,auto,auto applicant stable employment previous payment delay,0
+100808,26,44635.57,5525.5,0.2601,0,4,rent,education,education applicant stable employment clean payment history,0
+100809,40,15152.46,7734.01,0.4877,3,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100810,69,68837.56,15953.3,0.5064,0,31,own,home,home applicant stable employment clean payment history,0
+100811,23,66532.65,12520.31,0.3807,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100812,64,58114.2,19374.41,0.6542,0,20,mortgage,education,education applicant stable employment clean payment history,0
+100813,54,84104.37,6007.84,0.1949,0,30,own,education,education applicant stable employment clean payment history,0
+100814,34,25831.36,16850.47,0.3239,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100815,59,147977.49,27160.78,0.5895,1,28,mortgage,auto,auto applicant stable employment previous payment delay,0
+100816,62,28920.75,18332.52,0.2524,1,27,own,home,home applicant stable employment previous payment delay,0
+100817,23,74018.67,14624.05,0.6743,0,3,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100818,26,19379.26,12552.51,0.3202,0,0,mortgage,home,home applicant new employment clean payment history,0
+100819,53,29388.37,7764.73,0.3218,2,17,own,education,education applicant stable employment previous payment delay,0
+100820,69,112871.21,12748.91,0.2485,2,25,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100821,22,42467.96,30297.15,0.3085,3,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100822,53,77804.72,12365.08,0.1952,1,32,mortgage,education,education applicant stable employment previous payment delay,0
+100823,27,55844.45,7492.27,0.4821,0,6,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100824,52,46271.11,9701.53,0.5426,2,29,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100825,51,103789.25,15222.85,0.2846,0,24,rent,auto,auto applicant stable employment clean payment history,0
+100826,25,43037.95,10479.92,0.7082,1,0,rent,home,home applicant new employment previous payment delay,0
+100827,54,18408.98,18314.48,0.4797,0,30,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100828,64,31514.97,18766.87,0.0669,2,41,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100829,63,66380.29,23809.48,0.3408,1,43,mortgage,auto,auto applicant stable employment previous payment delay,0
+100830,22,60932.99,33702.04,0.6768,0,0,mortgage,home,home applicant new employment clean payment history,0
+100831,33,20704.74,25522.31,0.2533,2,0,rent,home,home applicant new employment previous payment delay,0
+100832,32,32912.63,7278.97,0.0953,0,5,mortgage,auto,auto applicant stable employment clean payment history,0
+100833,43,35598.3,7425.7,0.6444,0,11,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100834,28,40094.39,12717.68,0.3652,0,2,own,auto,auto applicant new employment clean payment history,0
+100835,62,22999.95,9964.02,0.4022,0,22,own,auto,auto applicant stable employment clean payment history,0
+100836,59,34696.56,6374.67,0.1268,0,39,mortgage,education,education applicant stable employment clean payment history,0
+100837,60,32835.46,10025.63,0.4763,1,35,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100838,30,74932.52,9814.01,0.2775,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100839,21,76497.76,8632.58,0.3233,2,0,rent,home,home applicant new employment previous payment delay,0
+100840,65,45243.05,10880.6,0.7644,0,35,mortgage,education,education applicant stable employment clean payment history,1
+100841,35,39512.73,28738.5,0.2755,1,14,rent,education,education applicant stable employment previous payment delay,0
+100842,53,52942.32,15206.9,0.424,0,20,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100843,65,31284.68,66614.39,0.4469,0,39,rent,home,home applicant stable employment clean payment history,1
+100844,22,26088.3,14925.56,0.6406,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100845,21,29227.88,11064.06,0.1702,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100846,21,34573.85,13395.66,0.3169,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100847,28,25850.61,15783.49,0.0967,2,2,mortgage,auto,auto applicant new employment previous payment delay,0
+100848,23,53590.8,17728.26,0.3061,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100849,61,73228.77,51527.06,0.3421,2,28,mortgage,education,education applicant stable employment previous payment delay,0
+100850,50,20477.79,7712.07,0.4182,0,6,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100851,69,49703.01,23350.65,0.3563,0,26,rent,home,home applicant stable employment clean payment history,0
+100852,60,43435.63,15291.28,0.3542,0,32,rent,home,home applicant stable employment clean payment history,0
+100853,68,59149.88,4811.61,0.5782,0,48,rent,home,home applicant stable employment clean payment history,0
+100854,32,48673.19,22047.49,0.2625,0,12,mortgage,auto,auto applicant stable employment clean payment history,0
+100855,35,22037.93,30453.47,0.1181,0,15,rent,home,home applicant stable employment clean payment history,0
+100856,62,24481.82,7652.86,0.2323,3,23,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100857,32,49820.56,13282.37,0.3919,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100858,23,,4352.56,0.2366,1,0,mortgage,home,home applicant new employment previous payment delay,0
+100859,53,14504.25,5894.5,0.3656,2,30,rent,auto,auto applicant stable employment previous payment delay,0
+100860,60,59287.25,26402.64,0.2942,0,39,rent,home,home applicant stable employment clean payment history,0
+100861,68,94305.25,9865.8,0.611,1,44,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100862,66,45063.86,6498.18,0.3647,0,31,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100863,26,66344.18,15508.59,0.4745,0,6,rent,auto,auto applicant stable employment clean payment history,0
+100864,58,33299.98,9513.17,0.6467,0,22,mortgage,home,home applicant stable employment clean payment history,1
+100865,62,45905.88,9837.59,0.1678,1,20,rent,home,home applicant stable employment previous payment delay,0
+100866,55,20100.45,21602.45,0.3431,0,32,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100867,61,13502.24,6278.42,0.3943,2,23,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100868,62,82332.5,7416.87,0.3795,1,29,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100869,42,28516.92,14767.03,0.4237,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100870,22,38156.82,25087.28,0.1222,1,0,rent,auto,auto applicant new employment previous payment delay,0
+100871,43,22867.15,29875.8,0.2489,1,18,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100872,30,22573.16,8670.74,0.4819,1,10,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100873,26,44550.97,24570.33,0.1686,0,0,mortgage,education,education applicant new employment clean payment history,0
+100874,27,32818.0,8024.92,0.553,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100875,55,60348.06,43784.54,0.531,0,35,rent,home,home applicant stable employment clean payment history,0
+100876,45,62874.51,6393.57,0.2926,0,13,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100877,47,58481.59,31682.23,0.3841,1,9,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100878,57,55895.01,8719.21,0.3241,0,18,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100879,47,116747.94,49444.7,0.3854,1,4,mortgage,auto,auto applicant stable employment previous payment delay,0
+100880,51,27250.4,19621.05,0.159,0,13,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100881,25,47561.83,6902.16,0.418,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+100882,62,91398.05,9514.24,0.6035,2,18,own,education,education applicant stable employment previous payment delay,0
+100883,42,98272.24,22198.23,0.3927,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100884,28,22427.2,26481.96,0.3451,1,0,own,home,home applicant new employment previous payment delay,0
+100885,60,41282.94,12759.54,0.395,0,30,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100886,56,103462.72,13753.21,0.3878,1,26,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100887,23,64824.8,21871.28,0.6173,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+100888,30,54578.46,14554.7,0.3629,1,3,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+100889,21,43489.44,5763.05,0.3641,3,0,rent,education,education applicant new employment previous payment delay,0
+100890,34,39692.18,7875.93,0.5354,0,0,mortgage,home,home applicant new employment clean payment history,0
+100891,25,,15565.75,0.2131,1,4,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100892,55,42667.56,29438.65,0.2892,1,23,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100893,46,47886.16,38192.28,0.286,0,22,rent,home,home applicant stable employment clean payment history,0
+100894,69,51186.41,22174.41,0.6631,0,31,mortgage,home,home applicant stable employment clean payment history,1
+100895,57,33760.97,16102.65,0.4001,1,26,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100896,50,65687.97,21736.08,0.3201,2,22,mortgage,home,home applicant stable employment previous payment delay,0
+100897,45,243490.83,8661.23,0.2819,1,24,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100898,23,18447.01,12093.22,0.2792,0,0,mortgage,education,education applicant new employment clean payment history,0
+100899,24,58583.41,7819.02,0.1766,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100900,51,32270.07,5933.19,0.403,2,10,rent,home,home applicant stable employment previous payment delay,0
+100901,21,67344.16,16594.17,0.3786,0,0,rent,auto,auto applicant new employment clean payment history,0
+100902,23,50292.27,15071.84,0.127,0,0,own,auto,auto applicant new employment clean payment history,0
+100903,31,74534.7,20888.92,0.6484,0,0,rent,education,education applicant new employment clean payment history,0
+100904,64,93575.94,19052.86,0.2812,1,36,mortgage,education,education applicant stable employment previous payment delay,1
+100905,43,54493.22,15642.06,0.4951,0,12,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100906,55,91366.01,19183.4,0.322,3,18,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100907,41,13502.58,12994.17,0.4737,2,0,own,auto,auto applicant new employment previous payment delay,1
+100908,29,117565.25,17472.43,0.1056,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100909,39,60251.59,8333.23,0.4885,0,11,rent,auto,auto applicant stable employment clean payment history,0
+100910,25,88682.14,16988.79,0.5397,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100911,58,25061.01,20629.38,0.2386,1,25,mortgage,education,education applicant stable employment previous payment delay,0
+100912,29,31041.38,8644.75,0.1875,0,0,own,auto,auto applicant new employment clean payment history,0
+100913,39,53117.73,13817.5,0.3273,0,8,mortgage,home,home applicant stable employment clean payment history,0
+100914,69,48563.58,8907.58,0.3987,3,36,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100915,50,57278.91,9487.88,0.3076,0,27,rent,education,education applicant stable employment clean payment history,0
+100916,43,89008.16,6430.43,0.0987,0,22,own,auto,auto applicant stable employment clean payment history,0
+100917,47,18566.77,30416.9,0.2851,0,11,mortgage,auto,auto applicant stable employment clean payment history,0
+100918,59,83750.76,26707.38,0.3184,0,35,rent,auto,auto applicant stable employment clean payment history,0
+100919,33,49244.6,18945.69,0.3695,2,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+100920,52,43823.26,48142.82,0.433,0,13,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100921,63,21826.64,11813.41,0.5154,0,38,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+100922,49,64645.69,95860.14,0.7298,1,20,rent,home,home applicant stable employment previous payment delay,0
+100923,42,12993.97,11523.06,0.404,0,0,rent,home,home applicant new employment clean payment history,0
+100924,28,70025.64,15770.17,0.551,1,8,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100925,33,21576.11,10315.93,0.2243,0,0,mortgage,education,education applicant new employment clean payment history,0
+100926,67,50483.5,17017.74,0.1752,1,43,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100927,47,45910.87,22997.7,0.6371,0,5,rent,auto,auto applicant stable employment clean payment history,1
+100928,35,,12406.23,0.211,1,5,mortgage,home,home applicant stable employment previous payment delay,0
+100929,41,44433.09,42398.48,0.4826,0,21,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100930,49,33463.94,15606.57,0.0533,0,12,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100931,47,37099.86,15927.71,0.6166,0,24,mortgage,auto,auto applicant stable employment clean payment history,1
+100932,55,98724.21,7399.38,0.1154,1,26,mortgage,auto,auto applicant stable employment previous payment delay,0
+100933,33,65838.72,17536.23,0.5657,2,1,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100934,52,,12245.11,0.3911,0,14,own,home,home applicant stable employment clean payment history,1
+100935,42,43042.98,8996.98,0.5129,0,12,rent,home,home applicant stable employment clean payment history,0
+100936,67,20703.39,8065.02,0.3824,0,26,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100937,28,60697.68,75860.1,0.4712,0,0,mortgage,home,home applicant new employment clean payment history,0
+100938,28,18622.04,11256.94,0.2851,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100939,43,74123.51,5182.07,0.4971,1,15,rent,auto,auto applicant stable employment previous payment delay,0
+100940,45,52614.23,8485.86,0.7097,1,5,own,auto,auto applicant stable employment previous payment delay,0
+100941,54,182193.3,12919.34,0.5095,0,18,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100942,40,26767.01,19059.74,0.2533,1,17,rent,auto,auto applicant stable employment previous payment delay,0
+100943,65,46329.58,19160.72,0.5436,2,27,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100944,44,131802.28,20739.58,0.215,0,14,rent,education,education applicant stable employment clean payment history,0
+100945,27,94396.97,8785.35,0.1955,0,0,rent,home,home applicant new employment clean payment history,0
+100946,26,33425.8,16668.67,0.3541,1,4,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100947,68,55446.96,7559.51,0.3484,4,24,rent,auto,auto applicant stable employment previous payment delay,1
+100948,27,49074.74,8930.54,0.4057,0,6,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100949,67,57243.86,7357.6,0.416,0,23,mortgage,auto,auto applicant stable employment clean payment history,0
+100950,34,33380.45,6170.57,0.5829,1,13,rent,education,education applicant stable employment previous payment delay,0
+100951,25,46670.79,26681.78,0.3728,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+100952,35,20354.78,20901.95,0.5434,1,13,mortgage,home,home applicant stable employment previous payment delay,0
+100953,51,52802.72,25205.88,0.7137,0,19,rent,home,home applicant stable employment clean payment history,0
+100954,41,62787.51,13705.51,0.5475,1,1,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100955,59,43257.22,22135.21,0.4533,1,25,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100956,50,20165.37,4252.07,0.3814,1,17,rent,education,education applicant stable employment previous payment delay,0
+100957,40,84431.22,23412.07,0.6424,1,18,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100958,52,59903.41,14989.84,0.3625,1,9,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100959,68,32882.36,20082.84,0.459,2,39,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100960,41,42010.29,17103.1,0.5526,0,8,own,education,education applicant stable employment clean payment history,0
+100961,28,21474.72,7033.32,0.3088,0,0,own,education,education applicant new employment clean payment history,0
+100962,41,27890.03,5045.61,0.1199,2,6,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100963,62,36468.49,8409.9,0.3803,1,24,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100964,31,96339.28,19287.19,0.4741,1,7,mortgage,auto,auto applicant stable employment previous payment delay,0
+100965,67,,20922.06,0.3696,1,36,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100966,49,69711.29,5490.85,0.7881,1,16,own,education,education applicant stable employment previous payment delay,0
+100967,50,36458.36,7060.6,0.4303,0,26,mortgage,education,education applicant stable employment clean payment history,1
+100968,36,56183.09,8349.0,0.5171,0,7,rent,auto,auto applicant stable employment clean payment history,0
+100969,66,45353.04,10590.91,0.4963,2,26,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100970,22,79235.61,5511.91,0.1269,0,0,rent,auto,auto applicant new employment clean payment history,0
+100971,35,36528.71,5301.08,0.1334,1,0,mortgage,education,education applicant new employment previous payment delay,0
+100972,41,20642.54,7830.7,0.671,3,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+100973,44,22923.73,14130.13,0.4245,0,0,rent,education,education applicant new employment clean payment history,0
+100974,44,36587.7,6201.92,0.3701,1,20,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100975,28,24661.95,12391.03,0.3406,0,0,mortgage,education,education applicant new employment clean payment history,0
+100976,32,61427.73,26583.85,0.287,1,0,rent,home,home applicant new employment previous payment delay,0
+100977,25,37942.51,5732.13,0.6489,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100978,49,180960.42,11682.07,0.6254,0,14,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+100979,38,18849.79,26006.24,0.2934,2,15,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100980,48,54830.3,10179.44,0.4475,2,14,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100981,49,26360.6,9201.43,0.633,1,10,own,education,education applicant stable employment previous payment delay,0
+100982,55,37370.21,28460.5,0.3939,1,32,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100983,47,52985.88,10948.62,0.2039,0,15,rent,education,education applicant stable employment clean payment history,0
+100984,52,13643.87,27389.69,0.4375,1,16,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100985,49,55840.48,17655.94,0.274,1,18,rent,home,home applicant stable employment previous payment delay,0
+100986,52,139608.74,10690.93,0.646,1,13,rent,education,education applicant stable employment previous payment delay,0
+100987,51,38200.69,18247.78,0.643,0,28,mortgage,home,home applicant stable employment clean payment history,0
+100988,36,56550.78,16453.48,0.5273,0,8,rent,education,education applicant stable employment clean payment history,1
+100989,33,86138.09,25940.84,0.4541,2,0,mortgage,education,education applicant new employment previous payment delay,0
+100990,59,44793.83,9354.15,0.3608,1,27,own,home,home applicant stable employment previous payment delay,0
+100991,37,35613.21,13722.39,0.7552,1,13,mortgage,auto,auto applicant stable employment previous payment delay,0
+100992,47,14021.47,12836.07,0.1008,1,25,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+100993,30,69741.09,21114.1,0.2907,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100994,42,46062.63,6861.17,0.3728,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+100995,46,28085.93,25875.07,0.471,0,25,rent,auto,auto applicant stable employment clean payment history,0
+100996,51,52555.67,18089.98,0.3723,1,29,rent,home,home applicant stable employment previous payment delay,0
+100997,46,35559.97,5675.98,0.473,1,17,mortgage,home,home applicant stable employment previous payment delay,0
+100998,38,36657.22,29300.82,0.141,1,13,mortgage,education,education applicant stable employment previous payment delay,0
+100999,68,68422.71,57077.23,0.4114,1,45,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101000,46,23479.66,25621.63,0.7514,4,19,rent,education,education applicant stable employment previous payment delay,1
+101001,60,87205.56,33777.16,0.7431,1,24,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101002,57,22726.17,14122.03,0.4333,0,17,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101003,48,34047.58,4537.0,0.2015,1,21,mortgage,home,home applicant stable employment previous payment delay,0
+101004,64,141155.92,4029.19,0.3248,0,27,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101005,27,91130.25,15769.03,0.2375,1,0,own,auto,auto applicant new employment previous payment delay,0
+101006,66,51724.26,9092.58,0.4069,0,46,mortgage,auto,auto applicant stable employment clean payment history,0
+101007,62,29222.91,7372.6,0.2631,0,21,rent,auto,auto applicant stable employment clean payment history,0
+101008,45,36640.16,12825.81,0.1626,2,21,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101009,56,51036.76,19932.97,0.4074,1,19,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101010,46,50042.99,5196.33,0.7276,1,8,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101011,34,46631.01,9978.91,0.1708,1,0,mortgage,home,home applicant new employment previous payment delay,0
+101012,60,48196.52,35646.85,0.5963,0,30,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+101013,33,43568.67,6641.3,0.4372,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101014,36,22179.23,23513.85,0.7025,1,16,own,auto,auto applicant stable employment previous payment delay,0
+101015,46,36898.24,9749.05,0.1634,0,15,mortgage,education,education applicant stable employment clean payment history,0
+101016,62,81067.97,19048.92,0.3692,1,18,own,auto,auto applicant stable employment previous payment delay,0
+101017,39,23096.03,27262.38,0.6032,1,16,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101018,45,44167.5,21629.93,0.5569,0,22,rent,home,home applicant stable employment clean payment history,0
+101019,23,31230.03,24123.79,0.4798,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101020,26,52116.81,6319.94,0.3235,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,1
+101021,23,39586.83,27553.33,0.7318,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101022,24,110477.43,7675.2,0.4576,1,0,rent,education,education applicant new employment previous payment delay,0
+101023,63,64771.48,15814.81,0.5774,0,39,rent,home,home applicant stable employment clean payment history,1
+101024,62,23825.42,15801.5,0.6459,0,24,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101025,61,70910.61,18312.33,0.4591,0,33,mortgage,home,home applicant stable employment clean payment history,0
+101026,23,32014.41,16630.97,0.6126,0,0,rent,education,education applicant new employment clean payment history,0
+101027,24,35690.93,7719.64,0.397,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101028,34,58255.89,5555.74,0.6053,1,5,own,auto,auto applicant stable employment previous payment delay,0
+101029,48,37404.22,23553.43,0.1008,1,23,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101030,37,80103.17,15074.99,0.7461,0,1,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101031,44,32016.91,28200.5,0.1611,1,17,rent,education,education applicant stable employment previous payment delay,0
+101032,29,34876.88,12976.87,0.3619,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101033,56,,5359.59,0.804,1,26,mortgage,auto,auto applicant stable employment previous payment delay,0
+101034,36,35914.58,25033.85,0.2432,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101035,24,89729.54,10501.35,0.6886,2,0,own,home,home applicant new employment previous payment delay,0
+101036,57,69274.9,16685.61,0.3149,0,27,rent,home,home applicant stable employment clean payment history,0
+101037,65,125551.23,8770.52,0.2434,0,34,mortgage,auto,auto applicant stable employment clean payment history,0
+101038,21,170621.74,38901.81,0.4157,0,0,rent,auto,auto applicant new employment clean payment history,0
+101039,42,27808.74,7557.02,0.4192,1,11,rent,auto,auto applicant stable employment previous payment delay,0
+101040,61,50956.65,10728.62,0.3863,2,19,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101041,55,25670.3,14326.15,0.8005,1,18,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101042,62,31962.44,6568.77,0.1095,1,42,rent,home,home applicant stable employment previous payment delay,0
+101043,41,34663.92,16561.53,0.3668,2,20,mortgage,home,home applicant stable employment previous payment delay,0
+101044,39,27407.3,38091.32,0.1767,3,19,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101045,55,27486.82,9712.8,0.5601,1,18,own,education,education applicant stable employment previous payment delay,0
+101046,28,45281.04,17272.01,0.2097,0,3,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101047,32,25104.56,2236.95,0.5349,1,3,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101048,50,77899.11,13025.91,0.6026,0,10,rent,education,education applicant stable employment clean payment history,0
+101049,53,29591.3,10900.05,0.2757,2,30,mortgage,home,home applicant stable employment previous payment delay,0
+101050,26,229868.56,7847.71,0.5558,0,3,rent,auto,auto applicant stable employment clean payment history,0
+101051,45,38243.87,26982.47,0.2616,1,24,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101052,38,51001.47,10806.92,0.1185,0,11,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101053,45,24042.11,11904.12,0.1654,0,23,mortgage,home,home applicant stable employment clean payment history,0
+101054,67,125285.51,10454.89,0.2129,0,32,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101055,24,90737.44,3843.23,0.4265,0,0,rent,auto,auto applicant new employment clean payment history,0
+101056,69,57716.81,6401.0,0.6369,1,45,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101057,43,23371.17,24952.04,0.242,0,10,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101058,58,55042.82,3389.82,0.5769,2,31,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101059,41,26455.33,8118.45,0.093,1,19,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101060,36,109567.43,10302.91,0.5855,3,5,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101061,58,76500.85,41496.08,0.2929,1,21,mortgage,auto,auto applicant stable employment previous payment delay,0
+101062,54,51662.71,22017.49,0.292,1,29,mortgage,home,home applicant stable employment previous payment delay,0
+101063,28,12835.8,9300.65,0.364,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101064,55,28541.69,31192.53,0.4351,0,11,rent,home,home applicant stable employment clean payment history,1
+101065,57,71558.36,8255.75,0.4236,0,36,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101066,40,95519.53,25742.92,0.2125,0,16,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101067,66,90223.34,5523.29,0.4097,0,39,rent,education,education applicant stable employment clean payment history,0
+101068,52,20422.51,26839.17,0.229,1,11,rent,auto,auto applicant stable employment previous payment delay,0
+101069,37,57864.18,10260.05,0.1233,0,14,rent,home,home applicant stable employment clean payment history,0
+101070,21,85693.6,6846.36,0.398,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101071,54,19690.97,11601.12,0.3914,1,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101072,31,48808.15,15998.88,0.1341,3,8,mortgage,auto,auto applicant stable employment previous payment delay,0
+101073,58,56988.99,9685.77,0.2748,1,37,mortgage,home,home applicant stable employment previous payment delay,0
+101074,46,41546.95,19150.23,0.1013,1,24,mortgage,home,home applicant stable employment previous payment delay,0
+101075,43,17699.84,9145.84,0.6642,1,22,rent,education,education applicant stable employment previous payment delay,0
+101076,29,40981.09,19995.09,0.1729,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101077,55,40944.88,17808.73,0.358,0,12,mortgage,auto,auto applicant stable employment clean payment history,0
+101078,29,45186.8,12841.02,0.3545,1,1,rent,home,home applicant new employment previous payment delay,0
+101079,41,35957.42,10027.65,0.6699,0,15,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101080,61,38420.38,14742.67,0.0712,1,36,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101081,66,47961.87,19104.23,0.7375,1,22,own,home,home applicant stable employment previous payment delay,0
+101082,69,62526.77,51030.02,0.5826,0,26,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+101083,67,41463.35,24602.99,0.4181,1,31,rent,auto,auto applicant stable employment previous payment delay,0
+101084,48,39131.89,25194.81,0.4473,3,17,rent,auto,auto applicant stable employment previous payment delay,0
+101085,30,51575.12,99462.2,0.3984,0,7,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+101086,62,17043.02,18683.07,0.166,1,19,rent,home,home applicant stable employment previous payment delay,0
+101087,60,63727.36,18306.62,0.4133,1,40,mortgage,home,home applicant stable employment previous payment delay,0
+101088,69,,21112.27,0.4919,1,45,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101089,52,50102.76,6933.86,0.5363,2,16,mortgage,auto,auto applicant stable employment previous payment delay,0
+101090,27,83150.2,10011.24,0.7262,0,3,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101091,45,16746.62,9614.14,0.1785,0,23,mortgage,education,education applicant stable employment clean payment history,0
+101092,42,16554.14,20352.3,0.5313,0,8,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101093,62,56987.78,11929.7,0.8128,0,42,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101094,40,48829.3,14615.61,0.3276,1,14,own,auto,auto applicant stable employment previous payment delay,0
+101095,37,53830.6,27087.98,0.6554,0,1,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101096,24,,23413.03,0.8162,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101097,61,70643.02,12026.66,0.6558,0,23,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101098,58,81875.2,8642.98,0.6164,1,36,rent,auto,auto applicant stable employment previous payment delay,0
+101099,23,63971.33,27943.18,0.4521,1,0,mortgage,home,home applicant new employment previous payment delay,0
+101100,42,42469.62,22093.29,0.3777,3,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101101,44,15379.19,4702.89,0.4581,0,6,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101102,43,74837.91,10899.26,0.6733,3,5,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101103,66,95985.34,14877.2,0.4774,1,27,mortgage,education,education applicant stable employment previous payment delay,0
+101104,28,69878.07,22164.33,0.3905,2,1,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101105,36,30218.11,24138.56,0.4675,1,11,own,home,home applicant stable employment previous payment delay,0
+101106,29,71010.78,16067.26,0.5458,0,0,rent,home,home applicant new employment clean payment history,0
+101107,32,78691.57,19543.75,0.2594,0,0,mortgage,home,home applicant new employment clean payment history,0
+101108,65,115537.33,13928.45,0.2276,2,41,own,education,education applicant stable employment previous payment delay,0
+101109,67,30276.88,8621.35,0.4503,2,47,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101110,23,43280.18,11273.14,0.5407,2,0,mortgage,auto,auto applicant new employment previous payment delay,0
+101111,51,73939.29,13525.67,0.0723,2,15,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101112,32,50593.36,13061.95,0.5822,1,3,rent,home,home applicant stable employment previous payment delay,0
+101113,30,26515.1,3922.08,0.2912,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101114,35,61576.71,10317.9,0.5541,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101115,30,67390.81,13856.83,0.3094,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101116,45,,11126.77,0.4586,1,4,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101117,69,55313.47,11379.45,0.5479,0,38,mortgage,education,education applicant stable employment clean payment history,0
+101118,49,42519.23,18346.51,0.3969,1,9,mortgage,auto,auto applicant stable employment previous payment delay,0
+101119,56,,6625.48,0.5244,1,25,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101120,45,29870.28,4636.77,0.168,0,25,mortgage,home,home applicant stable employment clean payment history,0
+101121,21,35488.84,10653.99,0.3037,3,0,own,auto,auto applicant new employment previous payment delay,0
+101122,25,49317.88,21953.34,0.284,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101123,34,79493.04,40010.99,0.3008,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101124,32,,22211.9,0.275,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+101125,62,23845.17,5144.22,0.6968,1,39,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101126,62,15982.49,11486.89,0.1485,0,42,mortgage,home,home applicant stable employment clean payment history,0
+101127,62,49910.29,15784.95,0.5671,0,29,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101128,52,26500.84,14994.43,0.4132,1,19,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101129,48,39675.83,18968.75,0.4011,1,10,rent,auto,auto applicant stable employment previous payment delay,0
+101130,52,70527.5,7360.76,0.624,1,26,rent,auto,auto applicant stable employment previous payment delay,0
+101131,40,34446.12,13935.75,0.4172,1,0,mortgage,education,education applicant new employment previous payment delay,0
+101132,53,55670.47,17557.03,0.5535,0,23,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101133,59,41579.57,22849.54,0.6693,0,31,rent,auto,auto applicant stable employment clean payment history,0
+101134,58,70945.19,7913.17,0.3046,0,28,rent,education,education applicant stable employment clean payment history,0
+101135,51,63660.56,10674.87,0.4397,1,8,mortgage,home,home applicant stable employment previous payment delay,0
+101136,23,33504.55,2304.27,0.1264,2,0,own,education,education applicant new employment previous payment delay,0
+101137,56,44678.23,8919.99,0.2363,1,22,mortgage,education,education applicant stable employment previous payment delay,0
+101138,38,,9500.79,0.2595,0,0,own,auto,auto applicant new employment clean payment history,0
+101139,57,60861.57,6886.17,0.6075,0,37,own,education,education applicant stable employment clean payment history,0
+101140,47,22735.23,14878.13,0.1498,0,14,rent,home,home applicant stable employment clean payment history,0
+101141,64,70304.42,12882.63,0.4927,0,27,rent,home,home applicant stable employment clean payment history,0
+101142,37,26996.54,3076.39,0.6425,3,0,rent,education,education applicant new employment previous payment delay,1
+101143,66,106604.63,15368.58,0.2814,1,45,rent,auto,auto applicant stable employment previous payment delay,0
+101144,62,86099.11,7307.01,0.2361,0,24,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101145,37,57494.07,18319.07,0.4308,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101146,44,53448.73,5806.87,0.4723,0,16,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101147,47,43696.89,13622.86,0.2982,2,9,mortgage,auto,auto applicant stable employment previous payment delay,0
+101148,58,71195.73,11113.81,0.4771,0,26,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101149,54,39977.5,16268.99,0.6095,0,18,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101150,62,55801.91,14487.67,0.3625,1,33,own,home,home applicant stable employment previous payment delay,0
+101151,39,79186.72,11317.93,0.1191,0,15,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101152,45,35990.36,4921.77,0.3021,0,5,mortgage,education,education applicant stable employment clean payment history,0
+101153,42,34929.74,5114.4,0.2674,2,17,own,home,home applicant stable employment previous payment delay,0
+101154,65,25415.11,9140.53,0.6284,1,41,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101155,35,27297.22,13288.02,0.2068,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101156,49,17932.73,8996.93,0.4495,0,6,rent,auto,auto applicant stable employment clean payment history,0
+101157,26,73233.32,20058.09,0.4842,0,0,mortgage,home,home applicant new employment clean payment history,0
+101158,62,132574.89,11142.33,0.1654,3,28,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101159,39,107358.71,7134.82,0.5349,0,10,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101160,37,20043.37,11150.48,0.6251,1,2,rent,education,education applicant new employment previous payment delay,0
+101161,49,73033.25,15472.34,0.389,0,14,rent,auto,auto applicant stable employment clean payment history,0
+101162,45,107168.59,16500.98,0.4436,1,13,rent,auto,auto applicant stable employment previous payment delay,0
+101163,62,38129.92,45294.75,0.2558,1,26,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101164,47,51833.72,8649.09,0.4669,0,14,mortgage,education,education applicant stable employment clean payment history,0
+101165,46,16246.92,12736.65,0.1398,1,5,mortgage,auto,auto applicant stable employment previous payment delay,0
+101166,26,,17623.36,0.4694,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101167,22,27310.93,13157.87,0.256,0,0,mortgage,education,education applicant new employment clean payment history,0
+101168,40,54709.86,9648.89,0.6816,1,4,rent,education,education applicant stable employment previous payment delay,1
+101169,69,20771.53,4880.4,0.2141,1,44,mortgage,auto,auto applicant stable employment previous payment delay,0
+101170,65,66076.74,9585.03,0.357,1,40,rent,auto,auto applicant stable employment previous payment delay,0
+101171,51,86118.71,6648.15,0.5342,2,11,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101172,51,31864.6,4349.02,0.3867,0,17,mortgage,home,home applicant stable employment clean payment history,0
+101173,40,26230.88,7964.97,0.4299,1,19,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101174,29,14975.75,6764.14,0.182,0,1,own,home,home applicant new employment clean payment history,0
+101175,21,42339.37,19525.2,0.3924,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101176,37,35600.8,19746.07,0.3887,1,2,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101177,36,20888.19,7424.04,0.3556,0,0,mortgage,education,education applicant new employment clean payment history,0
+101178,30,62891.12,11280.73,0.6178,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101179,33,38273.62,3992.38,0.2208,2,12,rent,auto,auto applicant stable employment previous payment delay,0
+101180,22,27128.64,9688.35,0.3707,1,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101181,50,36133.84,17315.17,0.1109,1,28,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101182,66,88363.79,22838.65,0.3215,2,28,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101183,54,68296.6,8404.47,0.0954,0,16,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101184,42,45637.53,26468.37,0.2252,0,11,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101185,41,68906.64,4988.05,0.6627,0,3,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101186,36,25887.06,5937.49,0.4807,1,3,mortgage,home,home applicant stable employment previous payment delay,0
+101187,27,49901.36,21189.91,0.6066,2,0,rent,home,home applicant new employment previous payment delay,0
+101188,50,53158.18,39585.92,0.3238,0,14,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101189,48,37857.71,18411.5,0.3938,0,17,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101190,21,62286.63,13013.95,0.6093,2,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101191,41,31912.77,3207.13,0.3087,1,14,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101192,34,64886.92,3588.21,0.4013,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101193,29,66404.65,14532.11,0.2289,2,0,rent,auto,auto applicant new employment previous payment delay,1
+101194,55,9853.3,10585.7,0.5077,3,30,mortgage,auto,auto applicant stable employment previous payment delay,0
+101195,46,94340.72,6510.73,0.3497,0,10,mortgage,auto,auto applicant stable employment clean payment history,0
+101196,52,9171.0,13941.09,0.4884,0,30,mortgage,auto,auto applicant stable employment clean payment history,0
+101197,55,34932.5,14397.87,0.2101,1,26,rent,home,home applicant stable employment previous payment delay,1
+101198,69,,24683.01,0.5469,0,33,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101199,60,41171.12,14600.21,0.2221,0,34,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101200,51,21885.9,29686.76,0.0711,0,26,mortgage,home,home applicant stable employment clean payment history,0
+101201,64,26861.37,13429.33,0.2794,1,35,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101202,44,86232.13,12394.8,0.614,0,22,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101203,69,17037.51,26683.56,0.2655,0,34,own,education,education applicant stable employment clean payment history,0
+101204,58,91212.31,7072.81,0.4062,2,35,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101205,52,47557.46,83232.31,0.2865,0,24,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101206,65,25442.66,17050.2,0.5475,0,38,rent,education,education applicant stable employment clean payment history,0
+101207,46,35571.03,17112.06,0.6649,1,2,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101208,56,28015.88,18794.37,0.3606,2,12,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101209,34,78938.46,45258.18,0.1914,0,13,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+101210,68,73338.08,22362.26,0.3264,0,45,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101211,51,19043.12,4706.56,0.5977,1,13,mortgage,education,education applicant stable employment previous payment delay,0
+101212,59,39262.47,33264.82,0.1617,1,32,mortgage,auto,auto applicant stable employment previous payment delay,0
+101213,43,30492.86,10704.48,0.3389,1,7,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101214,63,99850.61,14323.41,0.2309,0,20,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101215,24,23328.84,5816.68,0.0443,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101216,26,118459.45,18807.88,0.1602,0,0,own,home,home applicant new employment clean payment history,0
+101217,45,48131.3,8748.23,0.2825,0,24,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101218,56,25872.5,14258.53,0.5996,1,31,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101219,60,33775.78,11107.05,0.4034,3,28,mortgage,auto,auto applicant stable employment previous payment delay,0
+101220,42,31543.08,46688.74,0.3555,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+101221,52,24317.7,48458.8,0.5205,2,19,own,education,education applicant stable employment previous payment delay,0
+101222,48,51645.32,13769.81,0.3422,0,25,rent,auto,auto applicant stable employment clean payment history,0
+101223,68,24950.43,13927.01,0.1391,2,42,rent,home,home applicant stable employment previous payment delay,0
+101224,53,14776.58,10480.4,0.2743,1,14,rent,auto,auto applicant stable employment previous payment delay,0
+101225,41,39782.32,27416.6,0.3409,2,7,rent,education,education applicant stable employment previous payment delay,0
+101226,68,18186.4,10788.13,0.5638,2,48,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101227,26,32412.89,10159.16,0.2447,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101228,69,,25237.48,0.317,0,39,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101229,28,30358.48,9415.43,0.3224,0,8,mortgage,education,education applicant stable employment clean payment history,0
+101230,35,147344.65,13035.86,0.3748,1,9,rent,education,education applicant stable employment previous payment delay,0
+101231,61,50565.58,4779.77,0.5993,1,18,rent,auto,auto applicant stable employment previous payment delay,0
+101232,56,56103.53,21114.68,0.4728,2,19,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101233,68,18452.98,47172.36,0.3045,1,47,mortgage,education,education applicant stable employment previous payment delay,0
+101234,57,34211.61,21349.78,0.5632,2,37,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101235,52,55183.34,34550.23,0.1379,1,24,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101236,37,,7708.15,0.286,1,6,own,home,home applicant stable employment previous payment delay,1
+101237,21,80775.95,15577.94,0.4845,1,0,rent,auto,auto applicant new employment previous payment delay,0
+101238,27,25298.92,7236.88,0.4522,0,0,mortgage,education,education applicant new employment clean payment history,0
+101239,35,41877.28,11521.3,0.2603,2,11,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101240,23,35513.62,22069.18,0.2649,1,2,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101241,45,53657.49,14273.83,0.14,1,9,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101242,59,34466.06,5333.61,0.3283,2,17,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101243,68,42235.17,5682.98,0.1874,0,44,rent,auto,auto applicant stable employment clean payment history,0
+101244,44,43050.47,5443.86,0.2271,1,15,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101245,63,32731.29,18387.83,0.359,0,28,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101246,69,64010.45,51099.57,0.7589,0,45,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+101247,63,55888.48,32389.77,0.4594,3,22,mortgage,auto,auto applicant stable employment previous payment delay,0
+101248,43,46688.93,3895.63,0.399,0,18,mortgage,auto,auto applicant stable employment clean payment history,0
+101249,36,38686.57,33647.68,0.0895,0,3,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101250,68,75970.41,24554.74,0.3149,0,40,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101251,32,43057.48,4892.97,0.793,0,0,own,education,education applicant new employment clean payment history,1
+101252,41,41411.61,10969.99,0.3204,0,17,mortgage,home,home applicant stable employment clean payment history,0
+101253,24,51926.24,27230.41,0.5325,1,2,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101254,59,124632.25,19106.46,0.3611,0,27,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101255,52,23454.18,5704.94,0.4737,0,11,mortgage,education,education applicant stable employment clean payment history,0
+101256,25,74863.47,19870.32,0.5264,0,0,rent,auto,auto applicant new employment clean payment history,0
+101257,31,17305.09,3329.66,0.5783,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101258,48,55243.18,11558.38,0.0501,0,18,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101259,47,116575.63,27991.94,0.0562,0,24,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101260,60,64136.42,13520.42,0.3086,1,30,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101261,34,53843.87,9659.44,0.6605,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101262,66,36017.23,23815.1,0.4792,2,27,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101263,42,49865.07,25174.55,0.3995,0,5,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101264,61,42674.87,31304.77,0.2639,0,34,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101265,32,31815.63,23583.97,0.3276,0,0,mortgage,home,home applicant new employment clean payment history,0
+101266,22,41796.52,26981.15,0.1689,0,0,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101267,23,54672.15,21512.52,0.8701,1,0,rent,auto,auto applicant new employment previous payment delay,1
+101268,39,32145.59,15876.47,0.2581,2,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101269,67,31462.29,14160.06,0.1754,0,30,rent,education,education applicant stable employment clean payment history,0
+101270,23,23199.04,11450.41,0.2744,0,0,rent,education,education applicant new employment clean payment history,0
+101271,39,60772.87,6075.14,0.6037,0,14,rent,education,education applicant stable employment clean payment history,0
+101272,26,66166.38,7179.95,0.5549,3,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101273,66,55682.06,11122.11,0.656,2,25,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101274,54,83353.32,15629.94,0.25,0,11,mortgage,home,home applicant stable employment clean payment history,0
+101275,58,51448.02,34082.12,0.5252,0,23,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101276,55,60815.87,13001.65,0.3447,1,22,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101277,53,57936.95,25648.99,0.4554,1,13,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101278,58,46613.85,26945.06,0.1334,1,14,rent,home,home applicant stable employment previous payment delay,0
+101279,21,36608.95,11493.76,0.5005,0,1,mortgage,auto,auto applicant new employment clean payment history,0
+101280,63,165675.1,19664.07,0.8145,3,36,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101281,57,38231.95,11403.86,0.2442,3,29,rent,education,education applicant stable employment previous payment delay,0
+101282,57,33988.15,31551.88,0.1391,1,23,mortgage,auto,auto applicant stable employment previous payment delay,0
+101283,40,62237.03,20197.18,0.8814,2,13,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101284,60,56303.95,6162.18,0.5354,1,33,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101285,39,22637.54,14838.66,0.4963,0,19,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101286,23,90896.16,38998.28,0.6991,0,3,own,education,education applicant stable employment clean payment history,0
+101287,65,46545.84,11875.11,0.6262,0,34,rent,auto,auto applicant stable employment clean payment history,0
+101288,32,26608.55,17872.43,0.2668,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+101289,25,94261.8,19049.98,0.1603,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+101290,51,69156.1,6810.32,0.6212,2,25,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101291,32,24452.85,18619.42,0.2243,0,6,mortgage,education,education applicant stable employment clean payment history,0
+101292,63,130281.21,5399.21,0.2049,1,19,own,education,education applicant stable employment previous payment delay,0
+101293,42,70427.46,8895.89,0.7081,1,6,mortgage,auto,auto applicant stable employment previous payment delay,0
+101294,21,48746.67,26882.21,0.2036,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101295,67,117550.15,16846.39,0.3344,1,43,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101296,46,53509.46,10960.9,0.6957,1,4,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101297,33,48269.46,17857.87,0.0972,0,9,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101298,54,34092.58,12847.96,0.7333,0,10,rent,home,home applicant stable employment clean payment history,0
+101299,46,67509.1,13469.4,0.0974,1,3,mortgage,auto,auto applicant stable employment previous payment delay,0
+101300,22,63712.22,20474.43,0.2819,0,0,mortgage,education,education applicant new employment clean payment history,0
+101301,58,49418.2,8326.6,0.1435,0,17,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101302,40,31745.54,13714.63,0.3378,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101303,55,52652.1,10905.53,0.3801,2,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101304,64,47174.59,4766.45,0.1664,1,25,mortgage,education,education applicant stable employment previous payment delay,0
+101305,50,23543.12,7344.48,0.3731,2,16,rent,auto,auto applicant stable employment previous payment delay,0
+101306,53,21818.28,37024.47,0.1824,1,20,mortgage,home,home applicant stable employment previous payment delay,0
+101307,33,66891.98,17155.43,0.4023,1,5,mortgage,home,home applicant stable employment previous payment delay,0
+101308,32,11718.94,5651.45,0.1983,1,0,rent,home,home applicant new employment previous payment delay,0
+101309,41,54883.93,4908.73,0.4134,2,15,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101310,62,37686.39,12420.37,0.1495,1,38,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101311,46,100663.21,36855.91,0.3673,2,20,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101312,38,37368.84,11832.52,0.1828,0,18,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101313,59,70454.07,31242.97,0.2729,0,16,mortgage,home,home applicant stable employment clean payment history,1
+101314,62,39406.95,16793.63,0.435,0,36,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101315,65,52185.58,18147.95,0.1799,1,26,rent,auto,auto applicant stable employment previous payment delay,0
+101316,35,73516.13,5607.06,0.0572,0,5,rent,home,home applicant stable employment clean payment history,0
+101317,55,38009.61,24572.66,0.0491,1,27,rent,home,home applicant stable employment previous payment delay,0
+101318,49,84804.61,10746.06,0.3939,0,24,rent,education,education applicant stable employment clean payment history,0
+101319,42,28380.74,23412.14,0.5574,2,2,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101320,40,57643.11,7869.81,0.6409,2,8,mortgage,home,home applicant stable employment previous payment delay,1
+101321,26,81426.16,14989.15,0.5783,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101322,34,70475.51,16794.42,0.2577,0,0,rent,auto,auto applicant new employment clean payment history,1
+101323,47,140652.09,12086.91,0.8503,2,7,mortgage,home,home applicant stable employment previous payment delay,0
+101324,64,32212.45,17377.9,0.6575,1,28,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101325,63,22959.06,11235.59,0.6534,0,32,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101326,30,28370.8,8761.4,0.2227,0,0,mortgage,auto,auto applicant new employment clean payment history,0
+101327,54,70491.22,37932.52,0.5354,0,12,rent,home,home applicant stable employment clean payment history,0
+101328,25,64463.7,26418.49,0.4058,0,0,mortgage,home,home applicant new employment clean payment history,0
+101329,54,51856.79,8147.27,0.2309,0,32,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101330,37,26433.14,19331.45,0.7161,1,0,rent,home,home applicant new employment previous payment delay,0
+101331,43,74740.47,8244.15,0.1599,0,19,rent,home,home applicant stable employment clean payment history,0
+101332,56,24994.53,6185.45,0.1716,1,21,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101333,41,92727.68,26159.72,0.4532,1,5,rent,home,home applicant stable employment previous payment delay,0
+101334,60,236000.96,4413.11,0.252,0,35,mortgage,home,home applicant stable employment clean payment history,0
+101335,47,59966.91,24402.88,0.2381,0,27,mortgage,auto,auto applicant stable employment clean payment history,0
+101336,69,67555.82,11335.91,0.2534,1,26,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101337,52,37381.35,11643.4,0.5421,1,10,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101338,35,18112.95,17436.8,0.7675,1,11,mortgage,education,education applicant stable employment previous payment delay,0
+101339,58,35189.55,19492.39,0.4393,1,23,rent,education,education applicant stable employment previous payment delay,1
+101340,40,26873.81,7807.79,0.4233,2,17,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101341,47,22118.01,21301.26,0.3854,0,13,mortgage,education,education applicant stable employment clean payment history,0
+101342,27,126411.53,14381.4,0.3745,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101343,26,56958.28,5905.06,0.5424,1,0,rent,auto,auto applicant new employment previous payment delay,0
+101344,49,60405.06,11963.09,0.1066,1,15,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101345,30,41358.68,32788.44,0.3084,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101346,69,44574.66,39727.01,0.1683,0,32,mortgage,education,education applicant stable employment clean payment history,0
+101347,62,83324.91,21296.04,0.3456,0,31,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+101348,55,48156.65,6162.74,0.4329,1,35,mortgage,auto,auto applicant stable employment previous payment delay,0
+101349,57,65636.14,18377.72,0.3986,2,23,mortgage,home,home applicant stable employment previous payment delay,0
+101350,50,44011.12,23226.74,0.719,1,11,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101351,23,40611.88,21412.07,0.5649,4,0,mortgage,education,education applicant new employment previous payment delay,0
+101352,40,22611.12,22252.74,0.0601,1,16,mortgage,home,home applicant stable employment previous payment delay,0
+101353,45,16518.53,16917.79,0.4441,1,25,mortgage,education,education applicant stable employment previous payment delay,0
+101354,65,42452.49,12745.48,0.6445,0,38,mortgage,auto,auto applicant stable employment clean payment history,0
+101355,31,50567.95,8996.23,0.5016,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101356,45,24164.22,3890.69,0.6622,0,17,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101357,37,48100.07,16660.02,0.4762,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101358,27,50491.68,15077.13,0.6135,0,0,rent,home,home applicant new employment clean payment history,1
+101359,26,14975.87,19195.37,0.438,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101360,38,29634.11,5600.42,0.4146,1,0,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101361,25,61328.21,20317.97,0.4641,1,0,own,auto,auto applicant new employment previous payment delay,0
+101362,24,60650.45,50789.98,0.2682,1,3,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101363,38,25990.3,14058.64,0.2152,0,17,rent,auto,auto applicant stable employment clean payment history,0
+101364,30,53484.46,12834.83,0.4176,1,6,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101365,48,86019.04,16331.51,0.2756,1,7,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101366,21,75161.18,50062.08,0.598,1,1,own,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101367,35,46517.92,6868.01,0.7294,0,14,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101368,43,37896.46,15246.18,0.1856,0,4,rent,home,home applicant stable employment clean payment history,0
+101369,68,34677.99,7944.4,0.0763,0,33,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101370,52,63405.18,9362.31,0.1739,0,8,rent,auto,auto applicant stable employment clean payment history,0
+101371,64,54573.69,12935.96,0.3038,0,39,mortgage,auto,auto applicant stable employment clean payment history,0
+101372,37,69298.06,32072.69,0.6749,0,1,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101373,43,,43072.67,0.6156,1,20,mortgage,education,education applicant stable employment previous payment delay,0
+101374,41,,17877.4,0.159,2,7,mortgage,education,education applicant stable employment previous payment delay,0
+101375,64,51638.66,10458.95,0.5152,2,42,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101376,68,75476.66,67526.83,0.2884,0,26,rent,education,education applicant stable employment clean payment history,0
+101377,68,79138.32,10118.19,0.305,1,38,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101378,57,,9216.6,0.2789,4,31,rent,home,home applicant stable employment previous payment delay,0
+101379,45,18133.58,4214.5,0.3905,2,1,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101380,47,114567.69,33105.66,0.4649,1,26,rent,auto,auto applicant stable employment previous payment delay,0
+101381,69,56452.92,25068.31,0.3734,0,30,rent,auto,auto applicant stable employment clean payment history,0
+101382,34,19092.15,64316.64,0.3064,0,2,rent,education,education applicant new employment clean payment history,1
+101383,37,33103.66,5414.36,0.8252,1,0,mortgage,education,education applicant new employment previous payment delay,0
+101384,64,,34468.84,0.6761,0,38,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101385,39,42031.63,13982.87,0.6098,0,0,rent,home,home applicant new employment clean payment history,0
+101386,32,36988.64,22560.71,0.6042,3,1,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101387,48,105924.84,4577.67,0.3658,0,18,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101388,36,27556.45,34691.61,0.2872,1,5,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101389,64,31603.26,22275.35,0.6867,2,37,rent,education,education applicant stable employment previous payment delay,0
+101390,65,55064.61,13026.08,0.5541,0,38,own,auto,auto applicant stable employment clean payment history,0
+101391,35,60763.84,20319.23,0.0892,0,12,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101392,46,64407.71,8122.78,0.1979,1,14,mortgage,education,education applicant stable employment previous payment delay,0
+101393,69,80917.14,9166.99,0.6707,2,38,mortgage,auto,auto applicant stable employment previous payment delay,0
+101394,57,54678.08,9884.87,0.3055,0,28,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101395,31,,4006.71,0.6102,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101396,49,42507.46,23391.85,0.3542,1,27,rent,auto,auto applicant stable employment previous payment delay,0
+101397,51,50740.72,28985.06,0.5493,1,9,rent,home,home applicant stable employment previous payment delay,0
+101398,53,52007.53,8468.65,0.2604,0,12,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101399,22,55177.14,16752.99,0.486,2,2,own,home,home applicant new employment previous payment delay,0
+101400,35,74974.02,11241.85,0.1133,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101401,62,66524.8,16537.37,0.5761,0,37,mortgage,home,home applicant stable employment clean payment history,0
+101402,32,50227.57,8884.6,0.5205,1,11,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101403,35,31413.11,7523.4,0.6122,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101404,36,50879.69,26472.15,0.1948,0,14,own,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101405,29,48271.19,12816.44,0.4964,0,2,mortgage,home,home applicant new employment clean payment history,0
+101406,28,54516.02,49730.36,0.3435,2,6,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101407,38,164981.55,13767.99,0.2248,0,15,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101408,63,36751.16,7317.68,0.4582,0,42,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101409,21,61837.11,29658.72,0.2111,0,0,rent,education,education applicant new employment clean payment history,0
+101410,34,88225.75,20131.08,0.3591,1,13,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101411,23,51735.58,21428.29,0.064,0,0,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101412,48,177338.36,28966.36,0.5974,0,25,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101413,33,39818.16,8740.15,0.3511,1,0,mortgage,auto,auto applicant new employment previous payment delay,0
+101414,59,58585.88,12299.15,0.3107,1,18,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101415,49,31591.93,11950.85,0.4458,2,14,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101416,59,40403.08,5773.39,0.5924,1,19,mortgage,auto,auto applicant stable employment previous payment delay,0
+101417,52,56213.58,11256.11,0.1421,2,25,mortgage,auto,auto applicant stable employment previous payment delay,1
+101418,42,78078.28,31845.35,0.5073,0,3,mortgage,home,home applicant stable employment clean payment history,0
+101419,63,58425.18,15588.2,0.2106,0,38,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101420,44,,5569.5,0.4282,1,9,mortgage,education,education applicant stable employment previous payment delay,0
+101421,67,46526.12,4859.57,0.2264,0,25,rent,education,education applicant stable employment clean payment history,0
+101422,69,,39422.99,0.104,0,31,own,auto,auto applicant stable employment clean payment history,0
+101423,49,216900.02,12597.99,0.2153,1,23,rent,auto,auto applicant stable employment previous payment delay,0
+101424,54,60890.39,8770.8,0.2263,2,16,own,education,education applicant stable employment previous payment delay,0
+101425,33,33000.74,11180.26,0.4953,0,0,rent,education,education applicant new employment clean payment history,0
+101426,60,33461.64,5114.07,0.2715,0,18,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101427,53,29188.38,33691.87,0.5747,0,15,mortgage,education,education applicant stable employment clean payment history,0
+101428,65,82052.38,10347.66,0.3249,1,27,mortgage,auto,auto applicant stable employment previous payment delay,0
+101429,34,40118.49,32494.01,0.2819,0,0,own,home,home applicant new employment clean payment history,0
+101430,59,52577.81,13815.88,0.637,2,21,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101431,44,47338.08,33833.13,0.1263,1,21,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101432,30,73300.36,15785.57,0.3945,2,0,rent,auto,auto applicant new employment previous payment delay,0
+101433,29,30769.85,23262.58,0.2013,0,5,mortgage,home,home applicant stable employment clean payment history,0
+101434,48,27131.08,21320.2,0.4033,0,15,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101435,36,55457.02,20033.06,0.5823,1,8,own,home,home applicant stable employment previous payment delay,0
+101436,25,68222.36,16750.06,0.4123,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101437,41,58858.57,11483.28,0.3364,0,14,mortgage,home,home applicant stable employment clean payment history,0
+101438,52,31407.45,46398.97,0.121,0,30,mortgage,home,home applicant stable employment clean payment history,0
+101439,36,71155.06,7409.3,0.3764,0,6,rent,home,home applicant stable employment clean payment history,0
+101440,67,32561.19,13397.19,0.5885,0,37,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101441,59,36796.34,13489.62,0.3277,2,29,own,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101442,46,29167.94,17354.14,0.3575,1,24,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101443,66,100271.53,10105.58,0.3544,1,31,mortgage,home,home applicant stable employment previous payment delay,0
+101444,42,69451.35,16392.6,0.6468,1,18,own,education,education applicant stable employment previous payment delay,0
+101445,27,68373.89,11971.12,0.1169,0,0,rent,auto,auto applicant new employment clean payment history,0
+101446,22,97340.1,4777.78,0.5473,1,2,own,auto,auto applicant new employment previous payment delay,0
+101447,66,230258.32,13442.94,0.7007,1,45,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101448,68,19147.47,6533.07,0.8197,1,41,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101449,57,32659.56,4327.08,0.4452,2,27,rent,education,education applicant stable employment previous payment delay,0
+101450,26,34930.08,14602.79,0.2403,0,0,mortgage,home,home applicant new employment clean payment history,0
+101451,35,30700.96,18345.22,0.5972,1,2,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101452,23,27101.09,18813.95,0.3286,1,0,rent,home,home applicant new employment previous payment delay,0
+101453,23,41572.36,19315.46,0.0338,2,0,rent,home,home applicant new employment previous payment delay,0
+101454,33,25106.15,3804.03,0.4231,0,7,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101455,49,58939.88,5515.62,0.3433,0,7,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101456,24,50434.67,48184.32,0.7728,1,0,rent,home,home applicant new employment previous payment delay,0
+101457,69,63867.49,6763.63,0.1868,1,42,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101458,43,64812.3,19871.6,0.2307,1,16,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101459,33,68299.23,8548.32,0.8011,0,13,mortgage,auto,auto applicant stable employment clean payment history,0
+101460,46,,14069.82,0.3389,0,10,rent,education,education applicant stable employment clean payment history,0
+101461,59,157413.11,8851.88,0.512,1,25,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101462,36,55766.97,19244.91,0.66,0,1,mortgage,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101463,23,17599.63,14601.85,0.2219,0,0,mortgage,home,home applicant new employment clean payment history,0
+101464,23,28245.61,9982.73,0.4402,2,3,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101465,62,18820.9,6750.61,0.3885,0,21,rent,education,education applicant stable employment clean payment history,0
+101466,26,49490.4,15899.66,0.3961,0,0,own,auto,auto applicant new employment clean payment history,0
+101467,52,45844.34,6073.76,0.5618,0,15,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101468,39,37887.1,17638.91,0.3768,2,19,mortgage,auto,auto applicant stable employment previous payment delay,0
+101469,59,148154.27,73660.0,0.5707,2,20,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,1
+101470,23,66299.7,32132.09,0.4644,1,0,rent,home,home applicant new employment previous payment delay,0
+101471,64,73083.22,21309.88,0.3673,0,35,mortgage,education,education applicant stable employment clean payment history,0
+101472,55,29375.3,12636.63,0.2676,1,12,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101473,43,28295.85,3788.82,0.3804,1,7,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101474,31,,5656.24,0.3696,0,0,rent,education,education applicant new employment clean payment history,0
+101475,68,53914.46,30755.23,0.3471,2,28,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101476,35,17659.49,7995.69,0.4958,0,10,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,1
+101477,45,44392.74,8480.17,0.4443,0,1,rent,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101478,40,49401.68,11995.98,0.3718,1,2,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101479,32,43550.13,6698.71,0.2289,2,8,rent,home,home applicant stable employment previous payment delay,0
+101480,41,,6018.54,0.384,1,2,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101481,28,36433.93,12928.53,0.6304,3,0,rent,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101482,21,44477.0,7483.87,0.4518,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101483,35,51531.06,8253.05,0.5828,3,11,own,home,home applicant stable employment previous payment delay,1
+101484,26,68366.31,8040.33,0.8422,0,0,own,education,education applicant new employment clean payment history,0
+101485,41,88829.22,18760.97,0.3565,2,13,mortgage,home,home applicant stable employment previous payment delay,0
+101486,63,41693.84,11488.69,0.4689,0,32,rent,home,home applicant stable employment clean payment history,0
+101487,28,,11895.65,0.3038,2,0,mortgage,auto,auto applicant new employment previous payment delay,0
+101488,21,62361.95,19692.93,0.7915,0,0,own,debt_consolidation,debt consolidation applicant new employment clean payment history,0
+101489,26,68594.3,12181.51,0.803,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,1
+101490,45,38607.03,11149.33,0.3266,1,25,rent,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101491,34,75713.85,18138.51,0.2353,1,6,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101492,44,84016.79,20626.43,0.3325,3,8,rent,education,education applicant stable employment previous payment delay,0
+101493,22,99750.52,12141.71,0.4254,2,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101494,37,130362.79,14078.37,0.3219,1,7,rent,auto,auto applicant stable employment previous payment delay,0
+101495,41,30438.73,8037.2,0.4552,0,6,rent,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101496,42,49396.95,7635.44,0.3328,1,16,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101497,48,49325.81,22025.27,0.38,2,4,mortgage,debt_consolidation,debt consolidation applicant stable employment previous payment delay,0
+101498,59,46446.65,17840.25,0.5391,0,18,mortgage,debt_consolidation,debt consolidation applicant stable employment clean payment history,0
+101499,43,34300.16,17960.75,0.5206,1,0,mortgage,debt_consolidation,debt consolidation applicant new employment previous payment delay,0
+101500,62,21653.9,16035.42,0.5027,1,30,own,home,home applicant stable employment previous payment delay,0
