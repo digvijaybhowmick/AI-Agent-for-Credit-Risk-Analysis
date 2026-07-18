@@ -5,7 +5,7 @@ learning model. You do not need Kaggle credentials or your own dataset.
 
 ## What you will do
 
-1. Create a safe, synthetic credit dataset.
+1. Procure a credit dataset.
 2. Upload it through the web interface.
 3. Select the target and predictor variables.
 4. Choose algorithms and hyperparameter grids.
