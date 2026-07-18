@@ -41,9 +41,7 @@ class PlanningAgent:
             )
 
         # Feature Scaling
-        plan.append(
-            "No scaling required for tree-based models"
-        )
+        plan.append("Standardize numerical features")
 
         # Train/Test Split
         plan.append(
@@ -59,19 +57,8 @@ class PlanningAgent:
             "Train Random Forest"
         )
 
-        plan.append(
-            "Train XGBoost"
-        )
-
         # Evaluation
-        plan.append(
-            "Evaluate using ROC-AUC, KS, Precision, Recall and F1"
-        )
-
-        # Explainability
-        plan.append(
-            "Generate SHAP explanations"
-        )
+        plan.append("Evaluate and select models using ROC-AUC")
 
         logger.info("Planning completed successfully.")
 

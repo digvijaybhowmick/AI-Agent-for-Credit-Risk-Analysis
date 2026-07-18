@@ -1,0 +1,8 @@
+selection_metric: roc_auc
+approval:
+  minimum_roc_auc: 0.65
+  maximum_auc_gap: 0.15
+  maximum_psi: 0.25
+  maximum_csi: 0.25
+threshold: 0.50
+plot_sample_size: 50000

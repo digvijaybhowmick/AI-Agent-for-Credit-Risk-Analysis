@@ -1,4 +1,5 @@
-import os
+from pathlib import Path
+
 import pandas as pd
 
 from app.core.logger import logger
@@ -6,30 +7,46 @@ from app.core.logger import logger
 
 class DataLoader:
 
-    def __init__(self, dataset_path):
-        self.dataset_path = dataset_path
+    def __init__(
+        self,
+        dataset_path,
+        filename="application_train.csv",
+        target_column="TARGET",
+    ):
+        self.dataset_path = Path(dataset_path).expanduser()
+        self.filename = filename
+        self.target_column = target_column
 
-    def load_data(self):
+    def load_data(self, nrows=None):
+        if nrows is not None and nrows <= 0:
+            raise ValueError("nrows must be a positive integer")
 
-        csv_file = os.path.join(
-            self.dataset_path,
-            "application_train.csv"
+        csv_file = (
+            self.dataset_path
+            if self.dataset_path.is_file()
+            else self.dataset_path / self.filename
         )
 
-        logger.info(f"Loading dataset from: {csv_file}")
-
-        try:
-
-            df = pd.read_csv(csv_file)
-
-            logger.info(
-                f"Dataset loaded successfully | Rows: {df.shape[0]} | Columns: {df.shape[1]}"
+        if not csv_file.is_file():
+            raise FileNotFoundError(
+                f"Expected dataset file was not found: {csv_file}"
             )
 
-            return df
+        logger.info("Loading dataset from: %s", csv_file)
+        df = pd.read_csv(csv_file, nrows=nrows)
 
-        except Exception as e:
+        if df.empty:
+            raise ValueError(f"Dataset is empty: {csv_file}")
+        if self.target_column not in df.columns:
+            raise ValueError(
+                f"Dataset must contain target column "
+                f"'{self.target_column}': {csv_file}"
+            )
 
-            logger.error(f"Failed to load dataset: {e}")
+        logger.info(
+            "Dataset loaded successfully | Rows: %s | Columns: %s",
+            df.shape[0],
+            df.shape[1],
+        )
 
-            raise
+        return df

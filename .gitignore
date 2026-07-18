@@ -2,5 +2,10 @@
 __pycache__/
 *.pyc
 logs/
+outputs/*.pkl
+outputs/*.json
+reports/*.html
+plots/*.png
+catboost_info/
 .DS_Store
 .env

@@ -1,0 +1,114 @@
+target_column: TARGET
+id_columns: []
+random_state: 42
+test_size: 0.20
+correlation_threshold: 0.95
+
+models:
+  logistic_regression:
+    enabled: true
+    category: standalone
+    reasons:
+      - Provides an interpretable linear baseline.
+    hyperparameters:
+      max_iter: 1000
+      class_weight: balanced
+  random_forest:
+    enabled: true
+    category: standalone
+    reasons:
+      - Bagged trees are robust to nonlinear relationships and outliers.
+    hyperparameters:
+      n_estimators: 150
+      max_depth: 12
+      min_samples_leaf: 3
+      class_weight: balanced
+  extra_trees:
+    enabled: true
+    category: standalone
+    reasons:
+      - Randomized trees provide a fast, low-variance ensemble baseline.
+    hyperparameters:
+      n_estimators: 150
+      max_depth: 14
+      min_samples_leaf: 3
+      class_weight: balanced
+  xgboost:
+    enabled: true
+    category: standalone
+    reasons:
+      - Strong performance on large structured datasets.
+      - Handles nonlinear interactions and class imbalance.
+    hyperparameters:
+      n_estimators: 200
+      max_depth: 5
+      learning_rate: 0.05
+      subsample: 0.8
+      colsample_bytree: 0.8
+      eval_metric: logloss
+  lightgbm:
+    enabled: true
+    category: standalone
+    reasons:
+      - Efficient histogram training for large tabular datasets.
+    hyperparameters:
+      n_estimators: 200
+      num_leaves: 31
+      learning_rate: 0.05
+      subsample: 0.8
+      colsample_bytree: 0.8
+      verbosity: -1
+  catboost:
+    enabled: true
+    category: standalone
+    reasons:
+      - Ordered boosting is robust on complex tabular relationships.
+    hyperparameters:
+      iterations: 200
+      depth: 6
+      learning_rate: 0.05
+      verbose: false
+      allow_writing_files: false
+  bagging:
+    enabled: true
+    category: ensemble
+    training_sample_rows: 30000
+    reasons:
+      - Bootstrap aggregation reduces estimator variance.
+    hyperparameters:
+      n_estimators: 40
+  adaboost:
+    enabled: true
+    category: ensemble
+    training_sample_rows: 30000
+    reasons:
+      - Sequential reweighting provides a complementary boosting ensemble.
+    hyperparameters:
+      n_estimators: 100
+      learning_rate: 0.05
+      algorithm: SAMME
+  soft_voting:
+    enabled: true
+    category: ensemble
+    training_sample_rows: 50000
+    reasons:
+      - Probability averaging combines linear, bagged, and boosted models.
+  stacking:
+    enabled: true
+    category: ensemble
+    training_sample_rows: 30000
+    reasons:
+      - Out-of-fold meta-learning combines complementary model errors.
+    hyperparameters:
+      cv: 3
+
+rejected_models:
+  svm:
+    reasons:
+      - Kernel training becomes prohibitively expensive on large datasets.
+  knn:
+    reasons:
+      - Prediction cost and distance concentration degrade at scale.
+  naive_bayes:
+    reasons:
+      - Conditional-independence assumptions are weak for correlated tabular data.
