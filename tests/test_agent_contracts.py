@@ -132,7 +132,7 @@ class ReportAgentTests(unittest.TestCase):
             output = ReportAgent(directory).generate(context)
             report = Path(output["path"]).read_text(encoding="utf-8")
 
-        self.assertIn("Autonomous Credit Risk Model Report", report)
+        self.assertIn("Autonomous Credit Risk Modeling Framework", report)
         self.assertIn("logistic_regression", report)
         self.assertIn("Executive Summary", output["sections"])
 

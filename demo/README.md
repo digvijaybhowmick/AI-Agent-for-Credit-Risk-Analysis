@@ -1,4 +1,4 @@
-# Beginner Demo: Build a Credit-Risk Model
+# Beginner Demo: Autonomous Credit Risk Modeling Framework
 
 This demo is for anyone—including someone who has never trained a machine
 learning model. You do not need Kaggle credentials or your own dataset.

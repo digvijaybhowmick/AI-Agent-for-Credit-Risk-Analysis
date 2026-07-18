@@ -16,7 +16,7 @@ from app.agents.report_agent import ReportAgent
 from app.agents.strategy_agent import StrategyAgent
 from app.agents.training_agent import TrainingAgent
 from app.agents.vintage_validation_agent import VintageValidationAgent
-from app.core.config import ensure_output_directories, load_yaml
+from app.core.config import ensure_output_directories, load_app_config, load_yaml
 from app.core.logger import logger
 from app.data.dataset_manager import DatasetManager
 from app.data.loader import DataLoader
@@ -54,12 +54,14 @@ def run(
     otv2=None,
 ):
     root = ensure_output_directories()
+    app_config = load_app_config()
+    application_name = app_config["application"]["name"]
     model_config = load_yaml("config/model_rules.yaml")
     evaluation_config = load_yaml("config/evaluation.yaml")
     target = target_column or model_config["target_column"]
     model_config["target_column"] = target
     filename = filename or "application_train.csv"
-    print("\n🧠 Autonomous Model Development Agent\n")
+    print(f"\n🧠 {application_name}\n")
 
     if dataframe is not None:
         raw_frame = dataframe.head(max_rows).copy() if max_rows else dataframe.copy()
@@ -219,6 +221,7 @@ def run(
         else "VALIDATE_AND_REVIEW_BEFORE_DEPLOYMENT"
     )
     report_context = {
+        "application_name": application_name,
         "profile": profile,
         "strategy": strategy,
         "feature_engineering": feature_output,
@@ -282,7 +285,7 @@ def run(
     )
 
     print("\n" + "=" * 60)
-    print("AUTONOMOUS PIPELINE COMPLETE")
+    print("AUTONOMOUS CREDIT RISK FRAMEWORK — PIPELINE COMPLETE")
     print("=" * 60)
     print(f"Winner              : {winner}")
     print(

@@ -6,7 +6,7 @@ from pathlib import Path
 import joblib
 import streamlit as st
 
-from app.core.config import load_yaml
+from app.core.config import load_app_config, load_yaml
 from app.data.tabular_reader import (
     SUPPORTED_EXTENSIONS,
     read_tabular_data,
@@ -14,14 +14,19 @@ from app.data.tabular_reader import (
 from main import run
 
 
+app_config = load_app_config()
+application = app_config["application"]
+
 st.set_page_config(
-    page_title="Autonomous Model Development Workbench",
+    page_title=application["name"],
     page_icon="🧠",
     layout="wide",
 )
-st.title("🧠 Autonomous Model Development Workbench")
+st.title(f"🧠 {application['name']}")
+st.caption(application["tagline"])
 st.write(
-    "Upload a tabular credit dataset, choose the target and predictors, "
+    "An agentic credit-risk workbench: upload a tabular dataset, choose the "
+    "target and predictors, "
     "select modelling families and algorithms, edit their hyperparameter "
     "grids, and run exhaustive cross-validated model development."
 )

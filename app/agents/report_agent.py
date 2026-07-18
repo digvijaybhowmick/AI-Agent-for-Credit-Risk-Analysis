@@ -21,6 +21,10 @@ class ReportAgent:
         training = context["training"]
         governance = context["governance"]
         explainability = context["explainability"]
+        application_name = context.get(
+            "application_name",
+            "Autonomous Credit Risk Modeling Framework",
+        )
         vintages = context.get("vintage_validation", {})
         model_rows = "".join(
             "<tr>"
@@ -74,14 +78,15 @@ class ReportAgent:
         )
         document = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Model Report</title><style>
+<title>{html.escape(application_name)} — Model Report</title><style>
 body{{font:15px Arial;margin:2rem auto;max-width:1200px;color:#172033}}
 h1,h2{{color:#153b66}}table{{border-collapse:collapse;width:100%}}
 th,td{{padding:.55rem;border:1px solid #ccd3dd;text-align:left}}
 .plots{{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}}
 img{{width:100%}}.status{{font-size:1.3rem;font-weight:bold}}
 </style></head><body>
-<h1>Autonomous Credit Risk Model Report</h1>
+<h1>{html.escape(application_name)}</h1>
+<p>Model Development, Governance and Validation Report</p>
 <h2>Executive Summary</h2>
 <p>Winner: <strong>{html.escape(context["winner"])}</strong>.
 Governance decision: <strong>{governance["status"]}</strong>.</p>

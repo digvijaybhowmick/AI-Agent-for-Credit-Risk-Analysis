@@ -1,8 +1,15 @@
-# Autonomous Credit Risk Model Development Agent
+# Autonomous Credit Risk Modeling Framework
+
+**An agentic framework for credit-risk model development, governance,
+explainability, stability monitoring, and reporting.**
 
 A configuration-driven, multi-agent machine-learning workbench for arbitrary
 binary credit-risk datasets. Every agent returns a structured dictionary that
 is consumed by the next stage and persisted in model metadata.
+
+This is more than a predictive model: it is an extensible framework that
+coordinates specialized agents across the complete model-development
+lifecycle.
 
 > Status: development/research workbench. The pipeline automates model
 > development and validation, but its output must still pass independent model
@@ -271,7 +278,7 @@ Model and governance rules live in `config/model_rules.yaml` and
 Exact metrics vary by environment and selected grid:
 
 ```text
-AUTONOMOUS PIPELINE COMPLETE
+AUTONOMOUS CREDIT RISK FRAMEWORK — PIPELINE COMPLETE
 Winner              : logistic_regression
 ROC AUC             : 0.7304
 Governance          : APPROVED

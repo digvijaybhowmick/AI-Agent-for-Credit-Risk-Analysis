@@ -1,5 +1,7 @@
 application:
-  name: Autonomous Credit Risk Model Development Agent
+  name: Autonomous Credit Risk Modeling Framework
+  short_name: Credit Risk AI Framework
+  tagline: Agentic model development, governance, explainability, and monitoring
   version: 1.0.0
 
 paths:
